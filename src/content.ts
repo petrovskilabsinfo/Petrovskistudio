@@ -25,12 +25,22 @@ export type StoreId = 'chrome' | 'edge' | 'steam' | 'msstore' | 'appstore' | 'go
 export interface Product {
   id: string;
   name: string;
-  kind: 'extension' | 'app' | 'mobile';
+  kind: 'game' | 'mobilegame' | 'extension' | 'app' | 'mobile';
+  tagline?: string;                                    // key in the texts when it differs from id
   icon: string;                                        // file in /public/icons
   links: Partial<Record<StoreId, string | 'soon'>>;    // 'soon' = not published yet
 }
 
 export const PRODUCTS: Product[] = [
+  // ---------------------------------------------------------------- games
+  {
+    id: 'jdm-blacklist', name: 'JDM Blacklist', kind: 'game', icon: '/icons/jdm-blacklist.png',
+    links: { steam: 'soon', msstore: 'https://apps.microsoft.com/detail/9mz1smgxcxt7' }
+  },
+  {
+    id: 'jdm-blacklist-mobile', name: 'JDM Blacklist', kind: 'mobilegame', icon: '/icons/jdm-blacklist.png', tagline: 'jdm-blacklist',
+    links: { appstore: 'soon', googleplay: 'soon' }
+  },
   // ---------------------------------------------------------------- browser extensions
   {
     id: 'musicadapt', name: 'MusicAdapt', kind: 'extension', icon: '/icons/musicadapt.png',
@@ -101,7 +111,7 @@ export const PRODUCTS: Product[] = [
     id: 'soundadapt-gaming', name: 'SoundAdapt Gaming', kind: 'app', icon: '/icons/soundadapt-gaming.png',
     links: {
       steam: 'https://store.steampowered.com/app/5588740/SoundAdapt_Gaming/',
-      msstore: 'soon'
+      msstore: 'https://apps.microsoft.com/detail/9nd3d2xtntnj'
     }
   },
   {

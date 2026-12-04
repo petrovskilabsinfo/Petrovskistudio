@@ -166,7 +166,8 @@ svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width:
   .product { grid-template-columns: 60px minmax(0, 1fr); gap: 14px 16px; padding: 18px; }
   .app-icon { width: 60px; height: 60px; padding: 8px; border-radius: 15px; }
   .stores { grid-column: 1 / -1; flex-direction: row; }
-  .stores .btn { flex: 1 1 0; padding: 0 10px; }
+  .stores { flex-wrap: wrap; }
+  .stores .btn { flex: 1 1 calc(50% - 4px); padding: 0 10px; }
   .policy { padding: 4px 20px; }
   .policy-item { grid-template-columns: minmax(0, 1fr); gap: 8px; }
 }

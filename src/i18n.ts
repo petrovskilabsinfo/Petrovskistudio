@@ -6,7 +6,7 @@ export interface Copy {
   nav: { products: string; privacy: string; theme: string; language: string };
   hero: { badge: string; title: string; highlight: string; subtitle: string; text: string; start: string; more: string };
   about: { quote: string; author: string };
-  products: { title: string; text: string; extensions: string; apps: string; mobile: string; soon: string };
+  products: { title: string; text: string; extensions: string; games: string; mobileGames: string; apps: string; mobile: string; soon: string };
   privacy: { title: string; sections: { title: string; body: string }[] };
   footer: { rights: string };
   taglines: Record<string, string>;   // product id -> one line under the product name
@@ -32,13 +32,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Our products"
     },
     "about": {
-      "quote": "After achieving worldwide recognition in music, I founded PetrovskiStudio — an innovation hub at the intersection of technology and creativity. We specialize in developing cutting-edge applications and startups, and we create world-class audio and video projects. Our work resonates around the world, uniting technology with art, and we are on the path to breakthrough discoveries. Thank you for being part of this journey.",
+      "quote": "After achieving worldwide recognition in music, I founded PetrovskiStudio — an innovation hub at the intersection of technology and creativity. We specialize in developing cutting-edge applications and startups, and we create world-class projects in audio, video and games. Our work resonates around the world, uniting technology with art, and we are on the path to breakthrough discoveries. Thank you for being part of this journey.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Products",
       "text": "Everything runs on your device. No accounts, no ads, no tracking.",
       "extensions": "Browser extensions",
+      "games": "Desktop games",
+      "mobileGames": "Mobile games",
       "apps": "Desktop apps",
       "mobile": "Mobile apps",
       "soon": "Coming soon"
@@ -83,7 +85,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Smoother gameplay",
       "soundadapt-gaming": "Better sound in games",
       "batteryadapt": "Longer laptop battery life",
-      "coloradapt-mobile": "Perfect colors on your device"
+      "coloradapt-mobile": "Perfect colors on your device",
+      "jdm-blacklist": "Race through Japan. Ten legends, one Blacklist"
     }
   },
   "ru": {
@@ -103,13 +106,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Наши продукты"
     },
     "about": {
-      "quote": "После достижения всемирного признания в музыке я основал PetrovskiStudio — инновационный центр на стыке технологий и творчества. Мы специализируемся на разработке передовых приложений и стартапов, а также создаем проекты мирового уровня в области аудио и видео. Наша работа находит отклик по всему миру, объединяя технологии с искусством, и мы на пути к прорывным открытиям. Спасибо, что являетесь частью этого путешествия.",
+      "quote": "После достижения всемирного признания в музыке я основал PetrovskiStudio — инновационный центр на стыке технологий и творчества. Мы специализируемся на разработке передовых приложений и стартапов, а также создаем проекты мирового уровня в области аудио, видео и игр. Наша работа находит отклик по всему миру, объединяя технологии с искусством, и мы на пути к прорывным открытиям. Спасибо, что являетесь частью этого путешествия.",
       "author": "Юрий Петровский"
     },
     "products": {
       "title": "Продукты",
       "text": "Всё работает на вашем устройстве. Без аккаунтов, рекламы и слежки.",
       "extensions": "Расширения для браузера",
+      "games": "Игры для компьютера",
+      "mobileGames": "Мобильные игры",
       "apps": "Программы для компьютера",
       "mobile": "Мобильные приложения",
       "soon": "Скоро"
@@ -154,7 +159,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Плавная картинка в играх",
       "soundadapt-gaming": "Лучший звук в играх",
       "batteryadapt": "Дольше работы ноутбука от батареи",
-      "coloradapt-mobile": "Идеальные цвета на вашем устройстве"
+      "coloradapt-mobile": "Идеальные цвета на вашем устройстве",
+      "jdm-blacklist": "Гонки по Японии. Десять легенд, один Blacklist"
     }
   },
   "es": {
@@ -174,13 +180,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Nuestros productos"
     },
     "about": {
-      "quote": "Tras alcanzar el reconocimiento mundial en la música, fundé PetrovskiStudio — un centro de innovación en la intersección de la tecnología y la creatividad. Nos especializamos en el desarrollo de aplicaciones y startups de vanguardia, y creamos proyectos de audio y vídeo de primer nivel mundial. Nuestro trabajo resuena en todo el mundo, uniendo la tecnología con el arte, y vamos camino de descubrimientos revolucionarios. Gracias por ser parte de este viaje.",
+      "quote": "Tras alcanzar el reconocimiento mundial en la música, fundé PetrovskiStudio — un centro de innovación en la intersección de la tecnología y la creatividad. Nos especializamos en el desarrollo de aplicaciones y startups de vanguardia, y creamos proyectos de audio, vídeo y videojuegos de primer nivel mundial. Nuestro trabajo resuena en todo el mundo, uniendo la tecnología con el arte, y vamos camino de descubrimientos revolucionarios. Gracias por ser parte de este viaje.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Productos",
       "text": "Todo funciona en tu dispositivo. Sin cuentas, sin anuncios, sin rastreo.",
       "extensions": "Extensiones de navegador",
+      "games": "Juegos para PC",
+      "mobileGames": "Juegos móviles",
       "apps": "Aplicaciones de escritorio",
       "mobile": "Aplicaciones móviles",
       "soon": "Próximamente"
@@ -225,7 +233,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Juego más fluido",
       "soundadapt-gaming": "Mejor sonido en los juegos",
       "batteryadapt": "Más autonomía para la batería del portátil",
-      "coloradapt-mobile": "Colores perfectos en tu dispositivo"
+      "coloradapt-mobile": "Colores perfectos en tu dispositivo",
+      "jdm-blacklist": "Carreras por Japón. Diez leyendas, una Blacklist"
     }
   },
   "zh": {
@@ -245,13 +254,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "我们的产品"
     },
     "about": {
-      "quote": "在音乐领域获得全球认可之后，我创立了 PetrovskiStudio——一个位于科技与创意交汇处的创新中心。我们专注于开发前沿的应用程序和初创项目，同时打造世界级的音频和视频作品。我们的作品在全球引起共鸣，将科技与艺术融为一体，我们正走在通往突破性发现的道路上。感谢您成为这段旅程的一部分。",
+      "quote": "在音乐领域获得全球认可之后，我创立了 PetrovskiStudio——一个位于科技与创意交汇处的创新中心。我们专注于开发前沿的应用程序和初创项目，同时打造世界级的音频、视频和游戏作品。我们的作品在全球引起共鸣，将科技与艺术融为一体，我们正走在通往突破性发现的道路上。感谢您成为这段旅程的一部分。",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "产品",
       "text": "一切都在您的设备上运行。无需账户，没有广告，没有追踪。",
       "extensions": "浏览器扩展",
+      "games": "电脑游戏",
+      "mobileGames": "手机游戏",
       "apps": "桌面应用",
       "mobile": "移动应用",
       "soon": "即将推出"
@@ -296,7 +307,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "更流畅的游戏体验",
       "soundadapt-gaming": "更好的游戏音效",
       "batteryadapt": "更长的笔记本电池续航",
-      "coloradapt-mobile": "您设备上的完美色彩"
+      "coloradapt-mobile": "您设备上的完美色彩",
+      "jdm-blacklist": "驰骋日本。十位传奇，一个 Blacklist"
     }
   },
   "hi": {
@@ -316,13 +328,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "हमारे उत्पाद"
     },
     "about": {
-      "quote": "संगीत में विश्वव्यापी पहचान हासिल करने के बाद मैंने PetrovskiStudio की स्थापना की — तकनीक और रचनात्मकता के संगम पर एक नवाचार केंद्र। हम अत्याधुनिक ऐप्स और स्टार्टअप विकसित करने में विशेषज्ञ हैं, और विश्वस्तरीय ऑडियो और वीडियो प्रोजेक्ट भी बनाते हैं। हमारा काम तकनीक को कला से जोड़ते हुए पूरी दुनिया में सराहा जाता है, और हम क्रांतिकारी खोजों की राह पर हैं। इस यात्रा का हिस्सा बनने के लिए धन्यवाद।",
+      "quote": "संगीत में विश्वव्यापी पहचान हासिल करने के बाद मैंने PetrovskiStudio की स्थापना की — तकनीक और रचनात्मकता के संगम पर एक नवाचार केंद्र। हम अत्याधुनिक ऐप्स और स्टार्टअप विकसित करने में विशेषज्ञ हैं, और विश्वस्तरीय ऑडियो, वीडियो और गेम प्रोजेक्ट भी बनाते हैं। हमारा काम तकनीक को कला से जोड़ते हुए पूरी दुनिया में सराहा जाता है, और हम क्रांतिकारी खोजों की राह पर हैं। इस यात्रा का हिस्सा बनने के लिए धन्यवाद।",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "उत्पाद",
       "text": "सब कुछ आपके डिवाइस पर चलता है। न कोई अकाउंट, न विज्ञापन, न ट्रैकिंग।",
       "extensions": "ब्राउज़र एक्सटेंशन",
+      "games": "डेस्कटॉप गेम्स",
+      "mobileGames": "मोबाइल गेम्स",
       "apps": "डेस्कटॉप ऐप्स",
       "mobile": "मोबाइल ऐप्स",
       "soon": "जल्द आ रहा है"
@@ -367,7 +381,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "ज़्यादा स्मूद गेमप्ले",
       "soundadapt-gaming": "गेम्स में बेहतर साउंड",
       "batteryadapt": "लैपटॉप बैटरी की लंबी लाइफ़",
-      "coloradapt-mobile": "आपके डिवाइस पर परफ़ेक्ट रंग"
+      "coloradapt-mobile": "आपके डिवाइस पर परफ़ेक्ट रंग",
+      "jdm-blacklist": "जापान में रेसिंग। दस दिग्गज, एक Blacklist"
     }
   },
   "ar": {
@@ -387,13 +402,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "منتجاتنا"
     },
     "about": {
-      "quote": "بعد أن حققتُ شهرة عالمية في الموسيقى، أسستُ PetrovskiStudio — مركزًا للابتكار عند ملتقى التكنولوجيا والإبداع. نحن متخصصون في تطوير التطبيقات والشركات الناشئة الرائدة، كما نصنع مشاريع صوتية ومرئية بمستوى عالمي. يلقى عملنا صدى في جميع أنحاء العالم، إذ يجمع بين التكنولوجيا والفن، ونحن على طريق اكتشافات رائدة. شكرًا لكونكم جزءًا من هذه الرحلة.",
+      "quote": "بعد أن حققتُ شهرة عالمية في الموسيقى، أسستُ PetrovskiStudio — مركزًا للابتكار عند ملتقى التكنولوجيا والإبداع. نحن متخصصون في تطوير التطبيقات والشركات الناشئة الرائدة، كما نصنع مشاريع صوتية ومرئية وألعابًا بمستوى عالمي. يلقى عملنا صدى في جميع أنحاء العالم، إذ يجمع بين التكنولوجيا والفن، ونحن على طريق اكتشافات رائدة. شكرًا لكونكم جزءًا من هذه الرحلة.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "المنتجات",
       "text": "كل شيء يعمل على جهازك. بلا حسابات، بلا إعلانات، بلا تتبّع.",
       "extensions": "إضافات المتصفح",
+      "games": "ألعاب الكمبيوتر",
+      "mobileGames": "ألعاب الجوال",
       "apps": "تطبيقات سطح المكتب",
       "mobile": "تطبيقات الجوال",
       "soon": "قريبًا"
@@ -438,7 +455,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "لعب أكثر سلاسة",
       "soundadapt-gaming": "صوت أفضل في الألعاب",
       "batteryadapt": "عمر أطول لبطارية الحاسوب المحمول",
-      "coloradapt-mobile": "ألوان مثالية على جهازك"
+      "coloradapt-mobile": "ألوان مثالية على جهازك",
+      "jdm-blacklist": "سباقات عبر اليابان. عشر أساطير، وBlacklist واحدة"
     }
   },
   "pt": {
@@ -458,13 +476,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Nossos produtos"
     },
     "about": {
-      "quote": "Depois de alcançar reconhecimento mundial na música, fundei a PetrovskiStudio — um centro de inovação na interseção entre tecnologia e criatividade. Somos especializados no desenvolvimento de aplicativos e startups de ponta e criamos projetos de áudio e vídeo de nível mundial. Nosso trabalho repercute no mundo todo, unindo tecnologia e arte, e estamos a caminho de descobertas revolucionárias. Obrigado por fazer parte desta jornada.",
+      "quote": "Depois de alcançar reconhecimento mundial na música, fundei a PetrovskiStudio — um centro de inovação na interseção entre tecnologia e criatividade. Somos especializados no desenvolvimento de aplicativos e startups de ponta e criamos projetos de áudio, vídeo e jogos de nível mundial. Nosso trabalho repercute no mundo todo, unindo tecnologia e arte, e estamos a caminho de descobertas revolucionárias. Obrigado por fazer parte desta jornada.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produtos",
       "text": "Tudo funciona no seu dispositivo. Sem contas, sem anúncios, sem rastreamento.",
       "extensions": "Extensões de navegador",
+      "games": "Jogos para PC",
+      "mobileGames": "Jogos para celular",
       "apps": "Aplicativos para desktop",
       "mobile": "Aplicativos móveis",
       "soon": "Em breve"
@@ -509,7 +529,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Jogabilidade mais fluida",
       "soundadapt-gaming": "Som melhor nos jogos",
       "batteryadapt": "Mais bateria no notebook",
-      "coloradapt-mobile": "Cores perfeitas no seu dispositivo"
+      "coloradapt-mobile": "Cores perfeitas no seu dispositivo",
+      "jdm-blacklist": "Corridas pelo Japão. Dez lendas, uma Blacklist"
     }
   },
   "bn": {
@@ -529,13 +550,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "আমাদের পণ্য"
     },
     "about": {
-      "quote": "সংগীতে বিশ্বব্যাপী স্বীকৃতি অর্জনের পর আমি PetrovskiStudio প্রতিষ্ঠা করি — প্রযুক্তি ও সৃজনশীলতার সংযোগস্থলে একটি উদ্ভাবন কেন্দ্র। আমরা অত্যাধুনিক অ্যাপ ও স্টার্টআপ তৈরিতে বিশেষজ্ঞ, এবং বিশ্বমানের অডিও ও ভিডিও প্রজেক্টও তৈরি করি। প্রযুক্তিকে শিল্পের সঙ্গে যুক্ত করে আমাদের কাজ সারা বিশ্বে সাড়া ফেলে, এবং আমরা যুগান্তকারী আবিষ্কারের পথে এগিয়ে চলেছি। এই যাত্রার অংশ হওয়ার জন্য ধন্যবাদ।",
+      "quote": "সংগীতে বিশ্বব্যাপী স্বীকৃতি অর্জনের পর আমি PetrovskiStudio প্রতিষ্ঠা করি — প্রযুক্তি ও সৃজনশীলতার সংযোগস্থলে একটি উদ্ভাবন কেন্দ্র। আমরা অত্যাধুনিক অ্যাপ ও স্টার্টআপ তৈরিতে বিশেষজ্ঞ, এবং বিশ্বমানের অডিও, ভিডিও ও গেম প্রজেক্টও তৈরি করি। প্রযুক্তিকে শিল্পের সঙ্গে যুক্ত করে আমাদের কাজ সারা বিশ্বে সাড়া ফেলে, এবং আমরা যুগান্তকারী আবিষ্কারের পথে এগিয়ে চলেছি। এই যাত্রার অংশ হওয়ার জন্য ধন্যবাদ।",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "পণ্য",
       "text": "সবকিছু আপনার ডিভাইসেই চলে। কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই, ট্র্যাকিং নেই।",
       "extensions": "ব্রাউজার এক্সটেনশন",
+      "games": "কম্পিউটার গেম",
+      "mobileGames": "মোবাইল গেম",
       "apps": "ডেস্কটপ অ্যাপ",
       "mobile": "মোবাইল অ্যাপ",
       "soon": "শীঘ্রই আসছে"
@@ -580,7 +603,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "আরও মসৃণ গেমপ্লে",
       "soundadapt-gaming": "গেমে আরও ভালো সাউন্ড",
       "batteryadapt": "ল্যাপটপের ব্যাটারি দীর্ঘস্থায়ী",
-      "coloradapt-mobile": "আপনার ডিভাইসে নিখুঁত রং"
+      "coloradapt-mobile": "আপনার ডিভাইসে নিখুঁত রং",
+      "jdm-blacklist": "জাপান জুড়ে রেস। দশ কিংবদন্তি, একটি Blacklist"
     }
   },
   "ja": {
@@ -600,13 +624,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "製品を見る"
     },
     "about": {
-      "quote": "音楽で世界的な評価を得たのち、私はテクノロジーとクリエイティビティが交わるイノベーションの拠点、PetrovskiStudio を設立しました。私たちは最先端のアプリケーションやスタートアップの開発を専門とし、世界水準のオーディオ・映像プロジェクトも手がけています。私たちの仕事はテクノロジーとアートを結びつけ、世界中で共感を呼んでいます。そして今、画期的な発見への道を歩んでいます。この旅の一員でいてくださり、ありがとうございます。",
+      "quote": "音楽で世界的な評価を得たのち、私はテクノロジーとクリエイティビティが交わるイノベーションの拠点、PetrovskiStudio を設立しました。私たちは最先端のアプリケーションやスタートアップの開発を専門とし、世界水準のオーディオ・映像・ゲームプロジェクトも手がけています。私たちの仕事はテクノロジーとアートを結びつけ、世界中で共感を呼んでいます。そして今、画期的な発見への道を歩んでいます。この旅の一員でいてくださり、ありがとうございます。",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "製品",
       "text": "すべてお使いのデバイス上で動作します。アカウント不要、広告なし、トラッキングなし。",
       "extensions": "ブラウザ拡張機能",
+      "games": "PCゲーム",
+      "mobileGames": "モバイルゲーム",
       "apps": "デスクトップアプリ",
       "mobile": "モバイルアプリ",
       "soon": "近日公開"
@@ -651,7 +677,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "より滑らかなゲームプレイ",
       "soundadapt-gaming": "ゲームのサウンドをもっと良く",
       "batteryadapt": "ノートPCのバッテリーを長持ちさせる",
-      "coloradapt-mobile": "あなたのデバイスで最適な色を"
+      "coloradapt-mobile": "あなたのデバイスで最適な色を",
+      "jdm-blacklist": "日本を駆け抜けろ。10人の伝説、ひとつのBlacklist"
     }
   },
   "pa": {
@@ -671,13 +698,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "ਸਾਡੇ ਉਤਪਾਦ"
     },
     "about": {
-      "quote": "ਸੰਗੀਤ ਵਿੱਚ ਵਿਸ਼ਵ ਪੱਧਰੀ ਪਛਾਣ ਹਾਸਲ ਕਰਨ ਤੋਂ ਬਾਅਦ ਮੈਂ PetrovskiStudio ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ — ਤਕਨਾਲੋਜੀ ਅਤੇ ਰਚਨਾਤਮਕਤਾ ਦੇ ਸੰਗਮ 'ਤੇ ਇੱਕ ਨਵੀਨਤਾ ਕੇਂਦਰ। ਅਸੀਂ ਅਤਿ-ਆਧੁਨਿਕ ਐਪਸ ਅਤੇ ਸਟਾਰਟਅੱਪ ਵਿਕਸਿਤ ਕਰਨ ਵਿੱਚ ਮਾਹਰ ਹਾਂ, ਅਤੇ ਵਿਸ਼ਵ ਪੱਧਰੀ ਆਡੀਓ ਅਤੇ ਵੀਡੀਓ ਪ੍ਰੋਜੈਕਟ ਵੀ ਬਣਾਉਂਦੇ ਹਾਂ। ਸਾਡਾ ਕੰਮ ਤਕਨਾਲੋਜੀ ਨੂੰ ਕਲਾ ਨਾਲ ਜੋੜ ਕੇ ਪੂਰੀ ਦੁਨੀਆ ਵਿੱਚ ਗੂੰਜਦਾ ਹੈ, ਅਤੇ ਅਸੀਂ ਇਨਕਲਾਬੀ ਖੋਜਾਂ ਦੇ ਰਾਹ 'ਤੇ ਹਾਂ। ਇਸ ਸਫ਼ਰ ਦਾ ਹਿੱਸਾ ਬਣਨ ਲਈ ਧੰਨਵਾਦ।",
+      "quote": "ਸੰਗੀਤ ਵਿੱਚ ਵਿਸ਼ਵ ਪੱਧਰੀ ਪਛਾਣ ਹਾਸਲ ਕਰਨ ਤੋਂ ਬਾਅਦ ਮੈਂ PetrovskiStudio ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ — ਤਕਨਾਲੋਜੀ ਅਤੇ ਰਚਨਾਤਮਕਤਾ ਦੇ ਸੰਗਮ 'ਤੇ ਇੱਕ ਨਵੀਨਤਾ ਕੇਂਦਰ। ਅਸੀਂ ਅਤਿ-ਆਧੁਨਿਕ ਐਪਸ ਅਤੇ ਸਟਾਰਟਅੱਪ ਵਿਕਸਿਤ ਕਰਨ ਵਿੱਚ ਮਾਹਰ ਹਾਂ, ਅਤੇ ਵਿਸ਼ਵ ਪੱਧਰੀ ਆਡੀਓ, ਵੀਡੀਓ ਅਤੇ ਗੇਮ ਪ੍ਰੋਜੈਕਟ ਵੀ ਬਣਾਉਂਦੇ ਹਾਂ। ਸਾਡਾ ਕੰਮ ਤਕਨਾਲੋਜੀ ਨੂੰ ਕਲਾ ਨਾਲ ਜੋੜ ਕੇ ਪੂਰੀ ਦੁਨੀਆ ਵਿੱਚ ਗੂੰਜਦਾ ਹੈ, ਅਤੇ ਅਸੀਂ ਇਨਕਲਾਬੀ ਖੋਜਾਂ ਦੇ ਰਾਹ 'ਤੇ ਹਾਂ। ਇਸ ਸਫ਼ਰ ਦਾ ਹਿੱਸਾ ਬਣਨ ਲਈ ਧੰਨਵਾਦ।",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "ਉਤਪਾਦ",
       "text": "ਸਭ ਕੁਝ ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਚੱਲਦਾ ਹੈ। ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ, ਕੋਈ ਟਰੈਕਿੰਗ ਨਹੀਂ।",
       "extensions": "ਬ੍ਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ",
+      "games": "ਕੰਪਿਊਟਰ ਗੇਮਾਂ",
+      "mobileGames": "ਮੋਬਾਈਲ ਗੇਮਾਂ",
       "apps": "ਡੈਸਕਟਾਪ ਐਪਸ",
       "mobile": "ਮੋਬਾਈਲ ਐਪਸ",
       "soon": "ਜਲਦੀ ਆ ਰਿਹਾ ਹੈ"
@@ -722,7 +751,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "ਹੋਰ ਸੁਚਾਰੂ ਗੇਮਪਲੇ",
       "soundadapt-gaming": "ਗੇਮਾਂ ਵਿੱਚ ਬਿਹਤਰ ਆਵਾਜ਼",
       "batteryadapt": "ਲੈਪਟਾਪ ਬੈਟਰੀ ਦੀ ਲੰਬੀ ਉਮਰ",
-      "coloradapt-mobile": "ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਬਿਲਕੁਲ ਸਹੀ ਰੰਗ"
+      "coloradapt-mobile": "ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਬਿਲਕੁਲ ਸਹੀ ਰੰਗ",
+      "jdm-blacklist": "ਜਪਾਨ ਵਿੱਚ ਰੇਸ। ਦਸ ਦੰਤਕਥਾਵਾਂ, ਇੱਕ Blacklist"
     }
   },
   "de": {
@@ -742,13 +772,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Unsere Produkte"
     },
     "about": {
-      "quote": "Nachdem ich mit meiner Musik weltweite Anerkennung erlangt hatte, gründete ich PetrovskiStudio — ein Innovationszentrum an der Schnittstelle von Technologie und Kreativität. Wir sind auf die Entwicklung zukunftsweisender Anwendungen und Startups spezialisiert und realisieren Audio- und Videoprojekte von Weltklasse. Unsere Arbeit findet weltweit Anklang, verbindet Technologie mit Kunst, und wir sind auf dem Weg zu bahnbrechenden Entdeckungen. Danke, dass Sie Teil dieser Reise sind.",
+      "quote": "Nachdem ich mit meiner Musik weltweite Anerkennung erlangt hatte, gründete ich PetrovskiStudio — ein Innovationszentrum an der Schnittstelle von Technologie und Kreativität. Wir sind auf die Entwicklung zukunftsweisender Anwendungen und Startups spezialisiert und realisieren Audio-, Video- und Spieleprojekte von Weltklasse. Unsere Arbeit findet weltweit Anklang, verbindet Technologie mit Kunst, und wir sind auf dem Weg zu bahnbrechenden Entdeckungen. Danke, dass Sie Teil dieser Reise sind.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produkte",
       "text": "Alles läuft auf Ihrem Gerät. Keine Konten, keine Werbung, kein Tracking.",
       "extensions": "Browser-Erweiterungen",
+      "games": "PC-Spiele",
+      "mobileGames": "Mobile Spiele",
       "apps": "Desktop-Apps",
       "mobile": "Mobile Apps",
       "soon": "Demnächst"
@@ -793,7 +825,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Flüssigeres Gameplay",
       "soundadapt-gaming": "Besserer Sound in Spielen",
       "batteryadapt": "Längere Akkulaufzeit für Laptops",
-      "coloradapt-mobile": "Perfekte Farben auf Ihrem Gerät"
+      "coloradapt-mobile": "Perfekte Farben auf Ihrem Gerät",
+      "jdm-blacklist": "Rennen durch Japan. Zehn Legenden, eine Blacklist"
     }
   },
   "jv": {
@@ -813,13 +846,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Produk kita"
     },
     "about": {
-      "quote": "Sawise entuk pangakuan donya lumantar musik, aku ngedegake PetrovskiStudio — pusat inovasi ing patemon antarane teknologi lan kreativitas. Kita fokus ngembangake aplikasi lan startup sing canggih, uga nggawe proyek audio lan video kelas donya. Karya kita ditampa ing saindhenging donya, nggabungake teknologi karo seni, lan kita ana ing dalan tumuju panemuan-panemuan gedhe. Matur nuwun wis dadi bagean saka lelampahan iki.",
+      "quote": "Sawise entuk pangakuan donya lumantar musik, aku ngedegake PetrovskiStudio — pusat inovasi ing patemon antarane teknologi lan kreativitas. Kita fokus ngembangake aplikasi lan startup sing canggih, uga nggawe proyek audio, video, lan game kelas donya. Karya kita ditampa ing saindhenging donya, nggabungake teknologi karo seni, lan kita ana ing dalan tumuju panemuan-panemuan gedhe. Matur nuwun wis dadi bagean saka lelampahan iki.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produk",
       "text": "Kabeh mlaku ing piranti panjenengan. Tanpa akun, tanpa iklan, tanpa pelacakan.",
       "extensions": "Ekstensi browser",
+      "games": "Game komputer",
+      "mobileGames": "Game seluler",
       "apps": "Aplikasi desktop",
       "mobile": "Aplikasi seluler",
       "soon": "Enggal teka"
@@ -864,7 +899,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Game luwih lancar",
       "soundadapt-gaming": "Swara game luwih apik",
       "batteryadapt": "Baterei laptop luwih awet",
-      "coloradapt-mobile": "Werna sampurna ing piranti panjenengan"
+      "coloradapt-mobile": "Werna sampurna ing piranti panjenengan",
+      "jdm-blacklist": "Balapan ngubengi Jepang. Sepuluh legendha, siji Blacklist"
     }
   },
   "ko": {
@@ -884,13 +920,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "제품 보기"
     },
     "about": {
-      "quote": "음악으로 세계적인 인정을 받은 뒤, 저는 기술과 창의성이 만나는 혁신의 중심지 PetrovskiStudio를 설립했습니다. 우리는 최첨단 애플리케이션과 스타트업 개발을 전문으로 하며, 세계적 수준의 오디오·비디오 프로젝트도 만들고 있습니다. 우리의 작업은 기술과 예술을 하나로 묶어 전 세계에서 공감을 얻고 있으며, 우리는 획기적인 발견을 향해 나아가고 있습니다. 이 여정에 함께해 주셔서 감사합니다.",
+      "quote": "음악으로 세계적인 인정을 받은 뒤, 저는 기술과 창의성이 만나는 혁신의 중심지 PetrovskiStudio를 설립했습니다. 우리는 최첨단 애플리케이션과 스타트업 개발을 전문으로 하며, 세계적 수준의 오디오·비디오·게임 프로젝트도 만들고 있습니다. 우리의 작업은 기술과 예술을 하나로 묶어 전 세계에서 공감을 얻고 있으며, 우리는 획기적인 발견을 향해 나아가고 있습니다. 이 여정에 함께해 주셔서 감사합니다.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "제품",
       "text": "모든 기능이 사용자의 기기에서 실행됩니다. 계정, 광고, 추적이 없습니다.",
       "extensions": "브라우저 확장 프로그램",
+      "games": "PC 게임",
+      "mobileGames": "모바일 게임",
       "apps": "데스크톱 앱",
       "mobile": "모바일 앱",
       "soon": "출시 예정"
@@ -935,7 +973,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "더 부드러운 게임 플레이",
       "soundadapt-gaming": "게임 속 더 좋은 사운드",
       "batteryadapt": "노트북 배터리를 더 오래",
-      "coloradapt-mobile": "내 기기에서 완벽한 색상"
+      "coloradapt-mobile": "내 기기에서 완벽한 색상",
+      "jdm-blacklist": "일본을 가로지르는 레이스. 열 명의 전설, 하나의 Blacklist"
     }
   },
   "fr": {
@@ -955,13 +994,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Nos produits"
     },
     "about": {
-      "quote": "Après avoir obtenu une reconnaissance mondiale grâce à la musique, j’ai fondé PetrovskiStudio — un pôle d’innovation à la croisée de la technologie et de la créativité. Nous sommes spécialisés dans le développement d’applications et de startups de pointe, et nous créons des projets audio et vidéo de classe mondiale. Notre travail trouve un écho dans le monde entier, en unissant la technologie et l’art, et nous sommes en route vers des découvertes révolutionnaires. Merci de faire partie de ce voyage.",
+      "quote": "Après avoir obtenu une reconnaissance mondiale grâce à la musique, j’ai fondé PetrovskiStudio — un pôle d’innovation à la croisée de la technologie et de la créativité. Nous sommes spécialisés dans le développement d’applications et de startups de pointe, et nous créons des projets audio, vidéo et de jeux vidéo de classe mondiale. Notre travail trouve un écho dans le monde entier, en unissant la technologie et l’art, et nous sommes en route vers des découvertes révolutionnaires. Merci de faire partie de ce voyage.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produits",
       "text": "Tout fonctionne sur votre appareil. Pas de compte, pas de publicité, pas de pistage.",
       "extensions": "Extensions de navigateur",
+      "games": "Jeux PC",
+      "mobileGames": "Jeux mobiles",
       "apps": "Applications de bureau",
       "mobile": "Applications mobiles",
       "soon": "Bientôt disponible"
@@ -1006,7 +1047,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Un gameplay plus fluide",
       "soundadapt-gaming": "Un meilleur son dans les jeux",
       "batteryadapt": "Plus d’autonomie pour votre portable",
-      "coloradapt-mobile": "Des couleurs parfaites sur votre appareil"
+      "coloradapt-mobile": "Des couleurs parfaites sur votre appareil",
+      "jdm-blacklist": "Course à travers le Japon. Dix légendes, une Blacklist"
     }
   },
   "te": {
@@ -1026,13 +1068,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "మా ఉత్పత్తులు"
     },
     "about": {
-      "quote": "సంగీతంలో ప్రపంచవ్యాప్త గుర్తింపు పొందిన తర్వాత, నేను PetrovskiStudio ను స్థాపించాను — సాంకేతికత మరియు సృజనాత్మకత కలిసే చోట ఒక ఇన్నోవేషన్ కేంద్రం. అత్యాధునిక అప్లికేషన్లు మరియు స్టార్టప్‌లను అభివృద్ధి చేయడంలో మేము ప్రత్యేకత కలిగి ఉన్నాము, అలాగే ప్రపంచ స్థాయి ఆడియో మరియు వీడియో ప్రాజెక్ట్‌లను రూపొందిస్తాము. సాంకేతికతను కళతో కలుపుతూ మా పని ప్రపంచవ్యాప్తంగా ప్రతిధ్వనిస్తోంది, మరియు మేము విప్లవాత్మక ఆవిష్కరణల దారిలో ఉన్నాము. ఈ ప్రయాణంలో భాగమైనందుకు ధన్యవాదాలు.",
+      "quote": "సంగీతంలో ప్రపంచవ్యాప్త గుర్తింపు పొందిన తర్వాత, నేను PetrovskiStudio ను స్థాపించాను — సాంకేతికత మరియు సృజనాత్మకత కలిసే చోట ఒక ఇన్నోవేషన్ కేంద్రం. అత్యాధునిక అప్లికేషన్లు మరియు స్టార్టప్‌లను అభివృద్ధి చేయడంలో మేము ప్రత్యేకత కలిగి ఉన్నాము, అలాగే ప్రపంచ స్థాయి ఆడియో, వీడియో మరియు గేమ్ ప్రాజెక్ట్‌లను రూపొందిస్తాము. సాంకేతికతను కళతో కలుపుతూ మా పని ప్రపంచవ్యాప్తంగా ప్రతిధ్వనిస్తోంది, మరియు మేము విప్లవాత్మక ఆవిష్కరణల దారిలో ఉన్నాము. ఈ ప్రయాణంలో భాగమైనందుకు ధన్యవాదాలు.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "ఉత్పత్తులు",
       "text": "అన్నీ మీ పరికరంలోనే పనిచేస్తాయి. ఖాతాలు లేవు, ప్రకటనలు లేవు, ట్రాకింగ్ లేదు.",
       "extensions": "బ్రౌజర్ ఎక్స్‌టెన్షన్లు",
+      "games": "కంప్యూటర్ గేమ్‌లు",
+      "mobileGames": "మొబైల్ గేమ్‌లు",
       "apps": "డెస్క్‌టాప్ యాప్‌లు",
       "mobile": "మొబైల్ యాప్‌లు",
       "soon": "త్వరలో వస్తుంది"
@@ -1077,7 +1121,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "మరింత సాఫీగా గేమ్‌ప్లే",
       "soundadapt-gaming": "గేమ్‌లలో మెరుగైన సౌండ్",
       "batteryadapt": "ల్యాప్‌టాప్ బ్యాటరీ ఎక్కువసేపు",
-      "coloradapt-mobile": "మీ పరికరంలో పర్ఫెక్ట్ రంగులు"
+      "coloradapt-mobile": "మీ పరికరంలో పర్ఫెక్ట్ రంగులు",
+      "jdm-blacklist": "జపాన్ అంతటా రేస్. పది లెజెండ్లు, ఒకే Blacklist"
     }
   },
   "tr": {
@@ -1097,13 +1142,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Ürünlerimiz"
     },
     "about": {
-      "quote": "Müzikte dünya çapında tanınırlık kazandıktan sonra, teknoloji ile yaratıcılığın kesiştiği noktada bir inovasyon merkezi olan PetrovskiStudio'yu kurdum. Son teknoloji uygulamalar ve girişimler geliştirmede uzmanız; ayrıca dünya standartlarında ses ve video projeleri üretiyoruz. Çalışmalarımız teknolojiyi sanatla birleştirerek tüm dünyada yankı uyandırıyor ve çığır açan keşiflere doğru ilerliyoruz. Bu yolculuğun bir parçası olduğunuz için teşekkürler.",
+      "quote": "Müzikte dünya çapında tanınırlık kazandıktan sonra, teknoloji ile yaratıcılığın kesiştiği noktada bir inovasyon merkezi olan PetrovskiStudio'yu kurdum. Son teknoloji uygulamalar ve girişimler geliştirmede uzmanız; ayrıca dünya standartlarında ses, video ve oyun projeleri üretiyoruz. Çalışmalarımız teknolojiyi sanatla birleştirerek tüm dünyada yankı uyandırıyor ve çığır açan keşiflere doğru ilerliyoruz. Bu yolculuğun bir parçası olduğunuz için teşekkürler.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Ürünler",
       "text": "Her şey cihazınızda çalışır. Hesap yok, reklam yok, takip yok.",
       "extensions": "Tarayıcı uzantıları",
+      "games": "Bilgisayar oyunları",
+      "mobileGames": "Mobil oyunlar",
       "apps": "Masaüstü uygulamaları",
       "mobile": "Mobil uygulamalar",
       "soon": "Yakında"
@@ -1148,7 +1195,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Daha akıcı oyun deneyimi",
       "soundadapt-gaming": "Oyunlarda daha iyi ses",
       "batteryadapt": "Dizüstü bilgisayarda daha uzun pil ömrü",
-      "coloradapt-mobile": "Cihazınızda kusursuz renkler"
+      "coloradapt-mobile": "Cihazınızda kusursuz renkler",
+      "jdm-blacklist": "Japonya'da yarış. On efsane, tek Blacklist"
     }
   },
   "vi": {
@@ -1168,13 +1216,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Sản phẩm của chúng tôi"
     },
     "about": {
-      "quote": "Sau khi đạt được sự công nhận toàn cầu với âm nhạc, tôi đã thành lập PetrovskiStudio — một trung tâm đổi mới nằm ở giao điểm giữa công nghệ và sáng tạo. Chúng tôi chuyên phát triển các ứng dụng và startup tiên tiến, đồng thời tạo ra những dự án âm thanh và video đẳng cấp thế giới. Công việc của chúng tôi lan tỏa khắp thế giới, kết hợp công nghệ với nghệ thuật, và chúng tôi đang trên con đường hướng tới những khám phá đột phá. Cảm ơn bạn đã là một phần của hành trình này.",
+      "quote": "Sau khi đạt được sự công nhận toàn cầu với âm nhạc, tôi đã thành lập PetrovskiStudio — một trung tâm đổi mới nằm ở giao điểm giữa công nghệ và sáng tạo. Chúng tôi chuyên phát triển các ứng dụng và startup tiên tiến, đồng thời tạo ra những dự án âm thanh, video và game đẳng cấp thế giới. Công việc của chúng tôi lan tỏa khắp thế giới, kết hợp công nghệ với nghệ thuật, và chúng tôi đang trên con đường hướng tới những khám phá đột phá. Cảm ơn bạn đã là một phần của hành trình này.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Sản phẩm",
       "text": "Mọi thứ chạy trên thiết bị của bạn. Không tài khoản, không quảng cáo, không theo dõi.",
       "extensions": "Tiện ích trình duyệt",
+      "games": "Trò chơi máy tính",
+      "mobileGames": "Trò chơi di động",
       "apps": "Ứng dụng máy tính",
       "mobile": "Ứng dụng di động",
       "soon": "Sắp ra mắt"
@@ -1219,7 +1269,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Chơi game mượt mà hơn",
       "soundadapt-gaming": "Âm thanh hay hơn khi chơi game",
       "batteryadapt": "Pin laptop dùng lâu hơn",
-      "coloradapt-mobile": "Màu sắc hoàn hảo trên thiết bị của bạn"
+      "coloradapt-mobile": "Màu sắc hoàn hảo trên thiết bị của bạn",
+      "jdm-blacklist": "Đua xuyên Nhật Bản. Mười huyền thoại, một Blacklist"
     }
   },
   "it": {
@@ -1239,13 +1290,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "I nostri prodotti"
     },
     "about": {
-      "quote": "Dopo aver ottenuto un riconoscimento mondiale con la musica, ho fondato PetrovskiStudio — un polo di innovazione all’incrocio tra tecnologia e creatività. Siamo specializzati nello sviluppo di applicazioni e startup all’avanguardia e realizziamo progetti audio e video di livello mondiale. Il nostro lavoro trova riscontro in tutto il mondo, unendo tecnologia e arte, e siamo sulla strada verso scoperte rivoluzionarie. Grazie per far parte di questo viaggio.",
+      "quote": "Dopo aver ottenuto un riconoscimento mondiale con la musica, ho fondato PetrovskiStudio — un polo di innovazione all’incrocio tra tecnologia e creatività. Siamo specializzati nello sviluppo di applicazioni e startup all’avanguardia e realizziamo progetti audio, video e videogiochi di livello mondiale. Il nostro lavoro trova riscontro in tutto il mondo, unendo tecnologia e arte, e siamo sulla strada verso scoperte rivoluzionarie. Grazie per far parte di questo viaggio.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Prodotti",
       "text": "Tutto funziona sul tuo dispositivo. Niente account, niente pubblicità, nessun tracciamento.",
       "extensions": "Estensioni per il browser",
+      "games": "Giochi per PC",
+      "mobileGames": "Giochi per dispositivi mobili",
       "apps": "App desktop",
       "mobile": "App mobili",
       "soon": "Prossimamente"
@@ -1290,7 +1343,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Gameplay più fluido",
       "soundadapt-gaming": "Audio migliore nei giochi",
       "batteryadapt": "Più autonomia per il portatile",
-      "coloradapt-mobile": "Colori perfetti sul tuo dispositivo"
+      "coloradapt-mobile": "Colori perfetti sul tuo dispositivo",
+      "jdm-blacklist": "Corse attraverso il Giappone. Dieci leggende, una Blacklist"
     }
   },
   "th": {
@@ -1310,13 +1364,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "ผลิตภัณฑ์ของเรา"
     },
     "about": {
-      "quote": "หลังจากได้รับการยอมรับในระดับโลกจากดนตรี ผมได้ก่อตั้ง PetrovskiStudio ศูนย์กลางนวัตกรรม ณ จุดบรรจบของเทคโนโลยีและความคิดสร้างสรรค์ เราเชี่ยวชาญด้านการพัฒนาแอปพลิเคชันและสตาร์ทอัพที่ล้ำสมัย และสร้างสรรค์ผลงานด้านเสียงและวิดีโอระดับโลก ผลงานของเราได้รับการตอบรับทั่วโลกด้วยการผสานเทคโนโลยีเข้ากับศิลปะ และเรากำลังมุ่งสู่การค้นพบครั้งสำคัญ ขอบคุณที่เป็นส่วนหนึ่งของการเดินทางครั้งนี้",
+      "quote": "หลังจากได้รับการยอมรับในระดับโลกจากดนตรี ผมได้ก่อตั้ง PetrovskiStudio ศูนย์กลางนวัตกรรม ณ จุดบรรจบของเทคโนโลยีและความคิดสร้างสรรค์ เราเชี่ยวชาญด้านการพัฒนาแอปพลิเคชันและสตาร์ทอัพที่ล้ำสมัย และสร้างสรรค์ผลงานด้านเสียง วิดีโอ และเกมระดับโลก ผลงานของเราได้รับการตอบรับทั่วโลกด้วยการผสานเทคโนโลยีเข้ากับศิลปะ และเรากำลังมุ่งสู่การค้นพบครั้งสำคัญ ขอบคุณที่เป็นส่วนหนึ่งของการเดินทางครั้งนี้",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "ผลิตภัณฑ์",
       "text": "ทุกอย่างทำงานบนอุปกรณ์ของคุณ ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม",
       "extensions": "ส่วนขยายเบราว์เซอร์",
+      "games": "เกมคอมพิวเตอร์",
+      "mobileGames": "เกมมือถือ",
       "apps": "แอปเดสก์ท็อป",
       "mobile": "แอปมือถือ",
       "soon": "เร็วๆ นี้"
@@ -1361,7 +1417,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "เล่นเกมลื่นไหลขึ้น",
       "soundadapt-gaming": "เสียงในเกมดีขึ้น",
       "batteryadapt": "แบตเตอรี่แล็ปท็อปอยู่ได้นานขึ้น",
-      "coloradapt-mobile": "สีที่สมบูรณ์แบบบนอุปกรณ์ของคุณ"
+      "coloradapt-mobile": "สีที่สมบูรณ์แบบบนอุปกรณ์ของคุณ",
+      "jdm-blacklist": "ซิ่งทั่วญี่ปุ่น สิบตำนาน หนึ่ง Blacklist"
     }
   },
   "uk": {
@@ -1381,13 +1438,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Наші продукти"
     },
     "about": {
-      "quote": "Здобувши світове визнання в музиці, я заснував PetrovskiStudio — інноваційний центр на перетині технологій і творчості. Ми спеціалізуємося на розробці передових застосунків і стартапів, а також створюємо аудіо- та відеопроєкти світового рівня. Наша робота знаходить відгук у всьому світі, поєднуючи технології з мистецтвом, і ми на шляху до проривних відкриттів. Дякуємо, що ви є частиною цієї подорожі.",
+      "quote": "Здобувши світове визнання в музиці, я заснував PetrovskiStudio — інноваційний центр на перетині технологій і творчості. Ми спеціалізуємося на розробці передових застосунків і стартапів, а також створюємо проєкти світового рівня в галузі аудіо, відео та ігор. Наша робота знаходить відгук у всьому світі, поєднуючи технології з мистецтвом, і ми на шляху до проривних відкриттів. Дякуємо, що ви є частиною цієї подорожі.",
       "author": "Юрій Петровський"
     },
     "products": {
       "title": "Продукти",
       "text": "Усе працює на вашому пристрої. Без акаунтів, реклами та стеження.",
       "extensions": "Розширення для браузера",
+      "games": "Ігри для комп’ютера",
+      "mobileGames": "Мобільні ігри",
       "apps": "Програми для комп’ютера",
       "mobile": "Мобільні застосунки",
       "soon": "Незабаром"
@@ -1432,7 +1491,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Плавна картинка в іграх",
       "soundadapt-gaming": "Кращий звук в іграх",
       "batteryadapt": "Довша робота ноутбука від батареї",
-      "coloradapt-mobile": "Ідеальні кольори на вашому пристрої"
+      "coloradapt-mobile": "Ідеальні кольори на вашому пристрої",
+      "jdm-blacklist": "Перегони Японією. Десять легенд, один Blacklist"
     }
   },
   "my": {
@@ -1452,13 +1512,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "ကျွန်ုပ်တို့၏ ထုတ်ကုန်များ"
     },
     "about": {
-      "quote": "ဂီတဖြင့် ကမ္ဘာတစ်ဝှမ်း အသိအမှတ်ပြုခံရပြီးနောက် ကျွန်တော်သည် နည်းပညာနှင့် ဖန်တီးမှု ဆုံစည်းရာ ဆန်းသစ်တီထွင်မှု ဗဟိုဌာနဖြစ်သော PetrovskiStudio ကို တည်ထောင်ခဲ့ပါသည်။ ကျွန်ုပ်တို့သည် ခေတ်မီ အပလီကေးရှင်းများနှင့် စတားတပ်များ ဖန်တီးရာတွင် အထူးပြုပြီး ကမ္ဘာ့အဆင့်မီ အသံနှင့် ဗီဒီယို ပရောဂျက်များကိုလည်း ဖန်တီးပါသည်။ ကျွန်ုပ်တို့၏ လက်ရာများသည် နည်းပညာကို အနုပညာနှင့် ပေါင်းစပ်ကာ ကမ္ဘာတစ်ဝှမ်းတွင် ပဲ့တင်ထပ်နေပြီး ကျွန်ုပ်တို့သည် အရေးပါသော ရှာဖွေတွေ့ရှိမှုများဆီသို့ ဦးတည်နေပါသည်။ ဤခရီးစဉ်၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်ပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။",
+      "quote": "ဂီတဖြင့် ကမ္ဘာတစ်ဝှမ်း အသိအမှတ်ပြုခံရပြီးနောက် ကျွန်တော်သည် နည်းပညာနှင့် ဖန်တီးမှု ဆုံစည်းရာ ဆန်းသစ်တီထွင်မှု ဗဟိုဌာနဖြစ်သော PetrovskiStudio ကို တည်ထောင်ခဲ့ပါသည်။ ကျွန်ုပ်တို့သည် ခေတ်မီ အပလီကေးရှင်းများနှင့် စတားတပ်များ ဖန်တီးရာတွင် အထူးပြုပြီး ကမ္ဘာ့အဆင့်မီ အသံ၊ ဗီဒီယိုနှင့် ဂိမ်း ပရောဂျက်များကိုလည်း ဖန်တီးပါသည်။ ကျွန်ုပ်တို့၏ လက်ရာများသည် နည်းပညာကို အနုပညာနှင့် ပေါင်းစပ်ကာ ကမ္ဘာတစ်ဝှမ်းတွင် ပဲ့တင်ထပ်နေပြီး ကျွန်ုပ်တို့သည် အရေးပါသော ရှာဖွေတွေ့ရှိမှုများဆီသို့ ဦးတည်နေပါသည်။ ဤခရီးစဉ်၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်ပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "ထုတ်ကုန်များ",
       "text": "အားလုံး သင့်စက်ပေါ်တွင်သာ အလုပ်လုပ်ပါသည်။ အကောင့် မလိုပါ၊ ကြော်ငြာ မရှိပါ၊ ခြေရာခံခြင်း မရှိပါ။",
       "extensions": "ဘရောက်ဇာ တိုးချဲ့မှုများ",
+      "games": "ကွန်ပျူတာ ဂိမ်းများ",
+      "mobileGames": "မိုဘိုင်း ဂိမ်းများ",
       "apps": "ကွန်ပျူတာ အက်ပ်များ",
       "mobile": "မိုဘိုင်း အက်ပ်များ",
       "soon": "မကြာမီ ရောက်ရှိမည်"
@@ -1503,7 +1565,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "ပိုချောမွေ့သော ဂိမ်းကစားမှု",
       "soundadapt-gaming": "ဂိမ်းများတွင် ပိုကောင်းသော အသံ",
       "batteryadapt": "လက်ပ်တော့ ဘက်ထရီ ပိုခံစေခြင်း",
-      "coloradapt-mobile": "သင့်စက်ပေါ်တွင် ပြီးပြည့်စုံသော အရောင်များ"
+      "coloradapt-mobile": "သင့်စက်ပေါ်တွင် ပြီးပြည့်စုံသော အရောင်များ",
+      "jdm-blacklist": "ဂျပန်တစ်ဝှမ်း ကားပြိုင်ပါ။ ဒဏ္ဍာရီ ဆယ်ဦး၊ Blacklist တစ်ခု"
     }
   },
   "id": {
@@ -1523,13 +1586,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Produk kami"
     },
     "about": {
-      "quote": "Setelah meraih pengakuan dunia lewat musik, saya mendirikan PetrovskiStudio — pusat inovasi di persimpangan teknologi dan kreativitas. Kami berspesialisasi dalam mengembangkan aplikasi dan startup mutakhir, serta menciptakan proyek audio dan video kelas dunia. Karya kami bergema di seluruh dunia, memadukan teknologi dengan seni, dan kami sedang menuju penemuan-penemuan terobosan. Terima kasih telah menjadi bagian dari perjalanan ini.",
+      "quote": "Setelah meraih pengakuan dunia lewat musik, saya mendirikan PetrovskiStudio — pusat inovasi di persimpangan teknologi dan kreativitas. Kami berspesialisasi dalam mengembangkan aplikasi dan startup mutakhir, serta menciptakan proyek audio, video, dan game kelas dunia. Karya kami bergema di seluruh dunia, memadukan teknologi dengan seni, dan kami sedang menuju penemuan-penemuan terobosan. Terima kasih telah menjadi bagian dari perjalanan ini.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produk",
       "text": "Semuanya berjalan di perangkat Anda. Tanpa akun, tanpa iklan, tanpa pelacakan.",
       "extensions": "Ekstensi browser",
+      "games": "Game PC",
+      "mobileGames": "Game seluler",
       "apps": "Aplikasi desktop",
       "mobile": "Aplikasi seluler",
       "soon": "Segera hadir"
@@ -1574,7 +1639,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Gameplay lebih mulus",
       "soundadapt-gaming": "Suara lebih baik dalam game",
       "batteryadapt": "Baterai laptop lebih tahan lama",
-      "coloradapt-mobile": "Warna sempurna di perangkat Anda"
+      "coloradapt-mobile": "Warna sempurna di perangkat Anda",
+      "jdm-blacklist": "Balapan melintasi Jepang. Sepuluh legenda, satu Blacklist"
     }
   },
   "nl": {
@@ -1594,13 +1660,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Onze producten"
     },
     "about": {
-      "quote": "Nadat ik met mijn muziek wereldwijde erkenning had verworven, richtte ik PetrovskiStudio op — een innovatiecentrum op het snijvlak van technologie en creativiteit. Wij zijn gespecialiseerd in de ontwikkeling van vooruitstrevende applicaties en startups, en maken audio- en videoprojecten van wereldklasse. Ons werk vindt over de hele wereld weerklank, verbindt technologie met kunst, en we zijn op weg naar baanbrekende ontdekkingen. Bedankt dat u deel uitmaakt van deze reis.",
+      "quote": "Nadat ik met mijn muziek wereldwijde erkenning had verworven, richtte ik PetrovskiStudio op — een innovatiecentrum op het snijvlak van technologie en creativiteit. Wij zijn gespecialiseerd in de ontwikkeling van vooruitstrevende applicaties en startups, en maken audio-, video- en gameprojecten van wereldklasse. Ons werk vindt over de hele wereld weerklank, verbindt technologie met kunst, en we zijn op weg naar baanbrekende ontdekkingen. Bedankt dat u deel uitmaakt van deze reis.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Producten",
       "text": "Alles draait op uw apparaat. Geen accounts, geen advertenties, geen tracking.",
       "extensions": "Browserextensies",
+      "games": "Pc-games",
+      "mobileGames": "Mobiele games",
       "apps": "Desktop-apps",
       "mobile": "Mobiele apps",
       "soon": "Binnenkort"
@@ -1645,7 +1713,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Vloeiendere gameplay",
       "soundadapt-gaming": "Beter geluid in games",
       "batteryadapt": "Langere accuduur voor laptops",
-      "coloradapt-mobile": "Perfecte kleuren op uw apparaat"
+      "coloradapt-mobile": "Perfecte kleuren op uw apparaat",
+      "jdm-blacklist": "Racen door Japan. Tien legendes, één Blacklist"
     }
   },
   "sv": {
@@ -1665,13 +1734,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Våra produkter"
     },
     "about": {
-      "quote": "Efter att ha nått världsomspännande erkännande med min musik grundade jag PetrovskiStudio — ett innovationscentrum där teknik och kreativitet möts. Vi är specialiserade på att utveckla banbrytande applikationer och startups, och vi skapar ljud- och videoprojekt i världsklass. Vårt arbete når ut över hela världen och förenar teknik med konst, och vi är på väg mot banbrytande upptäckter. Tack för att du är en del av den här resan.",
+      "quote": "Efter att ha nått världsomspännande erkännande med min musik grundade jag PetrovskiStudio — ett innovationscentrum där teknik och kreativitet möts. Vi är specialiserade på att utveckla banbrytande applikationer och startups, och vi skapar ljud-, video- och spelprojekt i världsklass. Vårt arbete når ut över hela världen och förenar teknik med konst, och vi är på väg mot banbrytande upptäckter. Tack för att du är en del av den här resan.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produkter",
       "text": "Allt körs på din enhet. Inga konton, ingen reklam, ingen spårning.",
       "extensions": "Webbläsartillägg",
+      "games": "Datorspel",
+      "mobileGames": "Mobilspel",
       "apps": "Datorappar",
       "mobile": "Mobilappar",
       "soon": "Kommer snart"
@@ -1716,7 +1787,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Mjukare spelupplevelse",
       "soundadapt-gaming": "Bättre ljud i spel",
       "batteryadapt": "Längre batteritid för bärbara datorer",
-      "coloradapt-mobile": "Perfekta färger på din enhet"
+      "coloradapt-mobile": "Perfekta färger på din enhet",
+      "jdm-blacklist": "Race genom Japan. Tio legender, en Blacklist"
     }
   },
   "pl": {
@@ -1736,13 +1808,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Nasze produkty"
     },
     "about": {
-      "quote": "Po zdobyciu światowego uznania dzięki muzyce założyłem PetrovskiStudio — centrum innowacji na styku technologii i kreatywności. Specjalizujemy się w tworzeniu nowoczesnych aplikacji i startupów, a także realizujemy projekty audio i wideo na światowym poziomie. Nasza praca znajduje oddźwięk na całym świecie, łącząc technologię ze sztuką, a my zmierzamy ku przełomowym odkryciom. Dziękuję, że jesteś częścią tej podróży.",
+      "quote": "Po zdobyciu światowego uznania dzięki muzyce założyłem PetrovskiStudio — centrum innowacji na styku technologii i kreatywności. Specjalizujemy się w tworzeniu nowoczesnych aplikacji i startupów, a także realizujemy projekty audio, wideo i gry na światowym poziomie. Nasza praca znajduje oddźwięk na całym świecie, łącząc technologię ze sztuką, a my zmierzamy ku przełomowym odkryciom. Dziękuję, że jesteś częścią tej podróży.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produkty",
       "text": "Wszystko działa na Twoim urządzeniu. Bez kont, bez reklam, bez śledzenia.",
       "extensions": "Rozszerzenia przeglądarki",
+      "games": "Gry na komputer",
+      "mobileGames": "Gry mobilne",
       "apps": "Aplikacje na komputer",
       "mobile": "Aplikacje mobilne",
       "soon": "Wkrótce"
@@ -1787,7 +1861,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Płynniejsza rozgrywka",
       "soundadapt-gaming": "Lepszy dźwięk w grach",
       "batteryadapt": "Dłuższa praca laptopa na baterii",
-      "coloradapt-mobile": "Idealne kolory na Twoim urządzeniu"
+      "coloradapt-mobile": "Idealne kolory na Twoim urządzeniu",
+      "jdm-blacklist": "Wyścigi przez Japonię. Dziesięć legend, jedna Blacklist"
     }
   },
   "ro": {
@@ -1807,13 +1882,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Produsele noastre"
     },
     "about": {
-      "quote": "După ce am obținut recunoaștere mondială în muzică, am fondat PetrovskiStudio — un centru de inovare la intersecția dintre tehnologie și creativitate. Suntem specializați în dezvoltarea de aplicații și startupuri de ultimă generație și creăm proiecte audio și video de nivel mondial. Munca noastră are ecou în întreaga lume, unind tehnologia cu arta, iar noi suntem pe drumul spre descoperiri revoluționare. Îți mulțumim că faci parte din această călătorie.",
+      "quote": "După ce am obținut recunoaștere mondială în muzică, am fondat PetrovskiStudio — un centru de inovare la intersecția dintre tehnologie și creativitate. Suntem specializați în dezvoltarea de aplicații și startupuri de ultimă generație și creăm proiecte audio, video și jocuri de nivel mondial. Munca noastră are ecou în întreaga lume, unind tehnologia cu arta, iar noi suntem pe drumul spre descoperiri revoluționare. Îți mulțumim că faci parte din această călătorie.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produse",
       "text": "Totul rulează pe dispozitivul tău. Fără conturi, fără reclame, fără urmărire.",
       "extensions": "Extensii de browser",
+      "games": "Jocuri pentru PC",
+      "mobileGames": "Jocuri mobile",
       "apps": "Aplicații pentru desktop",
       "mobile": "Aplicații mobile",
       "soon": "În curând"
@@ -1858,7 +1935,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Joc mai fluid",
       "soundadapt-gaming": "Sunet mai bun în jocuri",
       "batteryadapt": "Autonomie mai mare pentru laptop",
-      "coloradapt-mobile": "Culori perfecte pe dispozitivul tău"
+      "coloradapt-mobile": "Culori perfecte pe dispozitivul tău",
+      "jdm-blacklist": "Curse prin Japonia. Zece legende, o singură Blacklist"
     }
   },
   "hu": {
@@ -1878,13 +1956,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Termékeink"
     },
     "about": {
-      "quote": "Miután a zenémmel világszerte elismerést szereztem, megalapítottam a PetrovskiStudiót — egy innovációs központot a technológia és a kreativitás találkozásánál. Élvonalbeli alkalmazások és startupok fejlesztésére specializálódtunk, emellett világszínvonalú audio- és videoprojekteket is készítünk. Munkánk az egész világon visszhangra talál, összekapcsolja a technológiát a művészettel, és úton vagyunk az áttörést jelentő felfedezések felé. Köszönjük, hogy része ennek az utazásnak.",
+      "quote": "Miután a zenémmel világszerte elismerést szereztem, megalapítottam a PetrovskiStudiót — egy innovációs központot a technológia és a kreativitás találkozásánál. Élvonalbeli alkalmazások és startupok fejlesztésére specializálódtunk, emellett világszínvonalú audio-, video- és játékprojekteket is készítünk. Munkánk az egész világon visszhangra talál, összekapcsolja a technológiát a művészettel, és úton vagyunk az áttörést jelentő felfedezések felé. Köszönjük, hogy része ennek az utazásnak.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Termékek",
       "text": "Minden az Ön eszközén fut. Nincs fiók, nincs hirdetés, nincs követés.",
       "extensions": "Böngészőbővítmények",
+      "games": "Számítógépes játékok",
+      "mobileGames": "Mobiljátékok",
       "apps": "Asztali alkalmazások",
       "mobile": "Mobilalkalmazások",
       "soon": "Hamarosan"
@@ -1929,7 +2009,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Gördülékenyebb játékmenet",
       "soundadapt-gaming": "Jobb hang a játékokban",
       "batteryadapt": "Hosszabb akkuidő a laptopon",
-      "coloradapt-mobile": "Tökéletes színek az eszközén"
+      "coloradapt-mobile": "Tökéletes színek az eszközén",
+      "jdm-blacklist": "Versenyezz Japánon át. Tíz legenda, egy Blacklist"
     }
   },
   "cs": {
@@ -1949,13 +2030,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Naše produkty"
     },
     "about": {
-      "quote": "Poté, co jsem se svou hudbou získal celosvětové uznání, založil jsem PetrovskiStudio — inovační centrum na průsečíku technologií a kreativity. Specializujeme se na vývoj špičkových aplikací a startupů a vytváříme audio a video projekty světové úrovně. Naše práce nachází odezvu po celém světě, spojuje technologie s uměním a jsme na cestě k průlomovým objevům. Děkujeme, že jste součástí této cesty.",
+      "quote": "Poté, co jsem se svou hudbou získal celosvětové uznání, založil jsem PetrovskiStudio — inovační centrum na průsečíku technologií a kreativity. Specializujeme se na vývoj špičkových aplikací a startupů a vytváříme audio, video a herní projekty světové úrovně. Naše práce nachází odezvu po celém světě, spojuje technologie s uměním a jsme na cestě k průlomovým objevům. Děkujeme, že jste součástí této cesty.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Produkty",
       "text": "Vše běží ve vašem zařízení. Žádné účty, žádné reklamy, žádné sledování.",
       "extensions": "Rozšíření prohlížeče",
+      "games": "Hry pro počítač",
+      "mobileGames": "Mobilní hry",
       "apps": "Aplikace pro počítač",
       "mobile": "Mobilní aplikace",
       "soon": "Již brzy"
@@ -2000,7 +2083,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Plynulejší hraní",
       "soundadapt-gaming": "Lepší zvuk ve hrách",
       "batteryadapt": "Delší výdrž baterie notebooku",
-      "coloradapt-mobile": "Dokonalé barvy ve vašem zařízení"
+      "coloradapt-mobile": "Dokonalé barvy ve vašem zařízení",
+      "jdm-blacklist": "Závody napříč Japonskem. Deset legend, jeden Blacklist"
     }
   },
   "el": {
@@ -2020,13 +2104,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "Τα προϊόντα μας"
     },
     "about": {
-      "quote": "Αφού κέρδισα παγκόσμια αναγνώριση με τη μουσική μου, ίδρυσα το PetrovskiStudio — ένα κέντρο καινοτομίας στο σημείο όπου συναντώνται η τεχνολογία και η δημιουργικότητα. Ειδικευόμαστε στην ανάπτυξη πρωτοποριακών εφαρμογών και startups, ενώ δημιουργούμε και έργα ήχου και βίντεο παγκόσμιας κλάσης. Η δουλειά μας βρίσκει απήχηση σε όλο τον κόσμο, ενώνοντας την τεχνολογία με την τέχνη, και βρισκόμαστε στον δρόμο για ριζοσπαστικές ανακαλύψεις. Σας ευχαριστούμε που είστε μέρος αυτού του ταξιδιού.",
+      "quote": "Αφού κέρδισα παγκόσμια αναγνώριση με τη μουσική μου, ίδρυσα το PetrovskiStudio — ένα κέντρο καινοτομίας στο σημείο όπου συναντώνται η τεχνολογία και η δημιουργικότητα. Ειδικευόμαστε στην ανάπτυξη πρωτοποριακών εφαρμογών και startups, ενώ δημιουργούμε και έργα ήχου, βίντεο και παιχνιδιών παγκόσμιας κλάσης. Η δουλειά μας βρίσκει απήχηση σε όλο τον κόσμο, ενώνοντας την τεχνολογία με την τέχνη, και βρισκόμαστε στον δρόμο για ριζοσπαστικές ανακαλύψεις. Σας ευχαριστούμε που είστε μέρος αυτού του ταξιδιού.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "Προϊόντα",
       "text": "Όλα λειτουργούν στη συσκευή σας. Χωρίς λογαριασμούς, χωρίς διαφημίσεις, χωρίς παρακολούθηση.",
       "extensions": "Επεκτάσεις προγράμματος περιήγησης",
+      "games": "Παιχνίδια υπολογιστή",
+      "mobileGames": "Παιχνίδια κινητού",
       "apps": "Εφαρμογές υπολογιστή",
       "mobile": "Εφαρμογές κινητού",
       "soon": "Σύντομα"
@@ -2071,7 +2157,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "Πιο ομαλό παιχνίδι",
       "soundadapt-gaming": "Καλύτερος ήχος στα παιχνίδια",
       "batteryadapt": "Μεγαλύτερη αυτονομία μπαταρίας φορητού υπολογιστή",
-      "coloradapt-mobile": "Τέλεια χρώματα στη συσκευή σας"
+      "coloradapt-mobile": "Τέλεια χρώματα στη συσκευή σας",
+      "jdm-blacklist": "Αγώνες σε όλη την Ιαπωνία. Δέκα θρύλοι, μία Blacklist"
     }
   },
   "he": {
@@ -2091,13 +2178,15 @@ export const COPY: Record<LangCode, Copy> = {
       "more": "המוצרים שלנו"
     },
     "about": {
-      "quote": "לאחר שזכיתי להכרה עולמית במוזיקה, ייסדתי את PetrovskiStudio — מרכז חדשנות בצומת שבין טכנולוגיה ליצירתיות. אנחנו מתמחים בפיתוח אפליקציות וסטארט־אפים חדשניים, ויוצרים גם פרויקטים של אודיו ווידאו ברמה עולמית. העבודה שלנו מהדהדת ברחבי העולם, מחברת בין טכנולוגיה לאמנות, ואנחנו בדרך לתגליות פורצות דרך. תודה שאתם חלק מהמסע הזה.",
+      "quote": "לאחר שזכיתי להכרה עולמית במוזיקה, ייסדתי את PetrovskiStudio — מרכז חדשנות בצומת שבין טכנולוגיה ליצירתיות. אנחנו מתמחים בפיתוח אפליקציות וסטארט־אפים חדשניים, ויוצרים גם פרויקטים של אודיו, וידאו ומשחקים ברמה עולמית. העבודה שלנו מהדהדת ברחבי העולם, מחברת בין טכנולוגיה לאמנות, ואנחנו בדרך לתגליות פורצות דרך. תודה שאתם חלק מהמסע הזה.",
       "author": "Yuri Petrovski"
     },
     "products": {
       "title": "מוצרים",
       "text": "הכול פועל במכשיר שלכם. בלי חשבונות, בלי פרסומות, בלי מעקב.",
       "extensions": "תוספים לדפדפן",
+      "games": "משחקי מחשב",
+      "mobileGames": "משחקים לנייד",
       "apps": "אפליקציות למחשב",
       "mobile": "אפליקציות לנייד",
       "soon": "בקרוב"
@@ -2142,7 +2231,8 @@ export const COPY: Record<LangCode, Copy> = {
       "frameadapt": "משחק חלק יותר",
       "soundadapt-gaming": "סאונד טוב יותר במשחקים",
       "batteryadapt": "חיי סוללה ארוכים יותר למחשב הנייד",
-      "coloradapt-mobile": "צבעים מושלמים במכשיר שלכם"
+      "coloradapt-mobile": "צבעים מושלמים במכשיר שלכם",
+      "jdm-blacklist": "מרוץ ברחבי יפן. עשר אגדות, Blacklist אחת"
     }
   }
 };

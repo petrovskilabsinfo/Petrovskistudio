@@ -63,6 +63,7 @@ function LanguageMenu({ value, onChange, label }: { value: LangCode; onChange: (
 
 function ProductRow({ p, tagline, soon }: { p: Product; tagline: string; soon: string }) {
   const stores = Object.keys(p.links) as StoreId[];
+  const main = stores.find((s) => p.links[s] && p.links[s] !== 'soon');   // the first store that is live gets the solid button
   return (
     <article className="glass product" id={p.id}>
       <img className="app-icon" src={p.icon} alt="" width="64" height="64" loading="lazy" />
@@ -71,13 +72,13 @@ function ProductRow({ p, tagline, soon }: { p: Product; tagline: string; soon: s
         <p className="tagline">{tagline}</p>
       </div>
       <div className="stores">
-        {stores.map((s, i) => {
+        {stores.map((s) => {
           const href = p.links[s];
           if (!href || href === 'soon') {
             return <span key={s} className="btn btn-soon" aria-disabled="true">{STORE_LABEL[s]}<small>{soon}</small></span>;
           }
           return (
-            <a key={s} className={i === 0 ? 'btn btn-primary' : 'btn btn-glass'} href={href} target="_blank" rel="noopener noreferrer">
+            <a key={s} className={s === main ? 'btn btn-primary' : 'btn btn-glass'} href={href} target="_blank" rel="noopener noreferrer">
               {STORE_LABEL[s]}
             </a>
           );
@@ -108,6 +109,8 @@ export default function App() {
   const extensions = PRODUCTS.filter((p) => p.kind === 'extension');
   const apps = PRODUCTS.filter((p) => p.kind === 'app');
   const mobile = PRODUCTS.filter((p) => p.kind === 'mobile');
+  const games = PRODUCTS.filter((p) => p.kind === 'game');
+  const mobileGames = PRODUCTS.filter((p) => p.kind === 'mobilegame');
 
   return (
     <div className="page">
@@ -143,14 +146,20 @@ export default function App() {
             <p>{c.products.text}</p>
           </div>
 
+          <h3 className="group-title">{c.products.games}</h3>
+          <div className="list">{games.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.tagline ?? p.id] ?? ''} soon={c.products.soon} />)}</div>
+
+          <h3 className="group-title">{c.products.mobileGames}</h3>
+          <div className="list">{mobileGames.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.tagline ?? p.id] ?? ''} soon={c.products.soon} />)}</div>
+
           <h3 className="group-title">{c.products.apps}</h3>
-          <div className="list">{apps.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.id] ?? ''} soon={c.products.soon} />)}</div>
+          <div className="list">{apps.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.tagline ?? p.id] ?? ''} soon={c.products.soon} />)}</div>
 
           <h3 className="group-title">{c.products.mobile}</h3>
-          <div className="list">{mobile.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.id] ?? ''} soon={c.products.soon} />)}</div>
+          <div className="list">{mobile.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.tagline ?? p.id] ?? ''} soon={c.products.soon} />)}</div>
 
           <h3 className="group-title">{c.products.extensions}</h3>
-          <div className="list">{extensions.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.id] ?? ''} soon={c.products.soon} />)}</div>
+          <div className="list">{extensions.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.tagline ?? p.id] ?? ''} soon={c.products.soon} />)}</div>
         </section>
 
         <section className="section" id="privacy">
