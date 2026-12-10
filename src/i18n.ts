@@ -6,7 +6,7 @@ export interface Copy {
   nav: { products: string; privacy: string; theme: string; language: string };
   hero: { badge: string; title: string; highlight: string; subtitle: string; text: string; start: string; more: string };
   about: { quote: string; author: string };
-  products: { title: string; text: string; extensions: string; games: string; mobileGames: string; apps: string; mobile: string; soon: string };
+  products: { title: string; text: string; extensions: string; ai: string; games: string; mobileGames: string; apps: string; mobile: string; soon: string };
   privacy: { title: string; sections: { title: string; body: string }[] };
   footer: { rights: string };
   taglines: Record<string, string>;   // product id -> one line under the product name
@@ -39,6 +39,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Products",
       "text": "Everything runs on your device. No accounts, no ads, no tracking.",
       "extensions": "Browser extensions",
+      "ai": "AI Assistant",
       "games": "Desktop games",
       "mobileGames": "Mobile games",
       "apps": "Desktop apps",
@@ -86,7 +87,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Better sound in games",
       "batteryadapt": "Longer laptop battery life",
       "coloradapt-mobile": "Perfect colors on your device",
-      "jdm-blacklist": "Race through Japan. Ten legends, one Blacklist"
+      "jdm-blacklist": "Race through Japan. Ten legends, one Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "ru": {
@@ -113,6 +115,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Продукты",
       "text": "Всё работает на вашем устройстве. Без аккаунтов, рекламы и слежки.",
       "extensions": "Расширения для браузера",
+      "ai": "ИИ-ассистент",
       "games": "Игры для компьютера",
       "mobileGames": "Мобильные игры",
       "apps": "Программы для компьютера",
@@ -160,7 +163,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Лучший звук в играх",
       "batteryadapt": "Дольше работы ноутбука от батареи",
       "coloradapt-mobile": "Идеальные цвета на вашем устройстве",
-      "jdm-blacklist": "Гонки по Японии. Десять легенд, один Blacklist"
+      "jdm-blacklist": "Гонки по Японии. Десять легенд, один Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "es": {
@@ -187,6 +191,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Productos",
       "text": "Todo funciona en tu dispositivo. Sin cuentas, sin anuncios, sin rastreo.",
       "extensions": "Extensiones de navegador",
+      "ai": "Asistente de IA",
       "games": "Juegos para PC",
       "mobileGames": "Juegos móviles",
       "apps": "Aplicaciones de escritorio",
@@ -234,7 +239,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Mejor sonido en los juegos",
       "batteryadapt": "Más autonomía para la batería del portátil",
       "coloradapt-mobile": "Colores perfectos en tu dispositivo",
-      "jdm-blacklist": "Carreras por Japón. Diez leyendas, una Blacklist"
+      "jdm-blacklist": "Carreras por Japón. Diez leyendas, una Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "zh": {
@@ -261,6 +267,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "产品",
       "text": "一切都在您的设备上运行。无需账户，没有广告，没有追踪。",
       "extensions": "浏览器扩展",
+      "ai": "AI 助手",
       "games": "电脑游戏",
       "mobileGames": "手机游戏",
       "apps": "桌面应用",
@@ -308,7 +315,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "更好的游戏音效",
       "batteryadapt": "更长的笔记本电池续航",
       "coloradapt-mobile": "您设备上的完美色彩",
-      "jdm-blacklist": "驰骋日本。十位传奇，一个 Blacklist"
+      "jdm-blacklist": "驰骋日本。十位传奇，一个 Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "hi": {
@@ -335,6 +343,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "उत्पाद",
       "text": "सब कुछ आपके डिवाइस पर चलता है। न कोई अकाउंट, न विज्ञापन, न ट्रैकिंग।",
       "extensions": "ब्राउज़र एक्सटेंशन",
+      "ai": "एआई असिस्टेंट",
       "games": "डेस्कटॉप गेम्स",
       "mobileGames": "मोबाइल गेम्स",
       "apps": "डेस्कटॉप ऐप्स",
@@ -382,7 +391,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "गेम्स में बेहतर साउंड",
       "batteryadapt": "लैपटॉप बैटरी की लंबी लाइफ़",
       "coloradapt-mobile": "आपके डिवाइस पर परफ़ेक्ट रंग",
-      "jdm-blacklist": "जापान में रेसिंग। दस दिग्गज, एक Blacklist"
+      "jdm-blacklist": "जापान में रेसिंग। दस दिग्गज, एक Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "ar": {
@@ -409,6 +419,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "المنتجات",
       "text": "كل شيء يعمل على جهازك. بلا حسابات، بلا إعلانات، بلا تتبّع.",
       "extensions": "إضافات المتصفح",
+      "ai": "المساعد الذكي",
       "games": "ألعاب الكمبيوتر",
       "mobileGames": "ألعاب الجوال",
       "apps": "تطبيقات سطح المكتب",
@@ -456,7 +467,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "صوت أفضل في الألعاب",
       "batteryadapt": "عمر أطول لبطارية الحاسوب المحمول",
       "coloradapt-mobile": "ألوان مثالية على جهازك",
-      "jdm-blacklist": "سباقات عبر اليابان. عشر أساطير، وBlacklist واحدة"
+      "jdm-blacklist": "سباقات عبر اليابان. عشر أساطير، وBlacklist واحدة",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "pt": {
@@ -483,6 +495,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produtos",
       "text": "Tudo funciona no seu dispositivo. Sem contas, sem anúncios, sem rastreamento.",
       "extensions": "Extensões de navegador",
+      "ai": "Assistente de IA",
       "games": "Jogos para PC",
       "mobileGames": "Jogos para celular",
       "apps": "Aplicativos para desktop",
@@ -530,7 +543,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Som melhor nos jogos",
       "batteryadapt": "Mais bateria no notebook",
       "coloradapt-mobile": "Cores perfeitas no seu dispositivo",
-      "jdm-blacklist": "Corridas pelo Japão. Dez lendas, uma Blacklist"
+      "jdm-blacklist": "Corridas pelo Japão. Dez lendas, uma Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "bn": {
@@ -557,6 +571,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "পণ্য",
       "text": "সবকিছু আপনার ডিভাইসেই চলে। কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই, ট্র্যাকিং নেই।",
       "extensions": "ব্রাউজার এক্সটেনশন",
+      "ai": "এআই সহকারী",
       "games": "কম্পিউটার গেম",
       "mobileGames": "মোবাইল গেম",
       "apps": "ডেস্কটপ অ্যাপ",
@@ -604,7 +619,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "গেমে আরও ভালো সাউন্ড",
       "batteryadapt": "ল্যাপটপের ব্যাটারি দীর্ঘস্থায়ী",
       "coloradapt-mobile": "আপনার ডিভাইসে নিখুঁত রং",
-      "jdm-blacklist": "জাপান জুড়ে রেস। দশ কিংবদন্তি, একটি Blacklist"
+      "jdm-blacklist": "জাপান জুড়ে রেস। দশ কিংবদন্তি, একটি Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "ja": {
@@ -631,6 +647,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "製品",
       "text": "すべてお使いのデバイス上で動作します。アカウント不要、広告なし、トラッキングなし。",
       "extensions": "ブラウザ拡張機能",
+      "ai": "AIアシスタント",
       "games": "PCゲーム",
       "mobileGames": "モバイルゲーム",
       "apps": "デスクトップアプリ",
@@ -678,7 +695,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "ゲームのサウンドをもっと良く",
       "batteryadapt": "ノートPCのバッテリーを長持ちさせる",
       "coloradapt-mobile": "あなたのデバイスで最適な色を",
-      "jdm-blacklist": "日本を駆け抜けろ。10人の伝説、ひとつのBlacklist"
+      "jdm-blacklist": "日本を駆け抜けろ。10人の伝説、ひとつのBlacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "pa": {
@@ -705,6 +723,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "ਉਤਪਾਦ",
       "text": "ਸਭ ਕੁਝ ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਚੱਲਦਾ ਹੈ। ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ, ਕੋਈ ਟਰੈਕਿੰਗ ਨਹੀਂ।",
       "extensions": "ਬ੍ਰਾਊਜ਼ਰ ਐਕਸਟੈਂਸ਼ਨ",
+      "ai": "ਏਆਈ ਸਹਾਇਕ",
       "games": "ਕੰਪਿਊਟਰ ਗੇਮਾਂ",
       "mobileGames": "ਮੋਬਾਈਲ ਗੇਮਾਂ",
       "apps": "ਡੈਸਕਟਾਪ ਐਪਸ",
@@ -752,7 +771,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "ਗੇਮਾਂ ਵਿੱਚ ਬਿਹਤਰ ਆਵਾਜ਼",
       "batteryadapt": "ਲੈਪਟਾਪ ਬੈਟਰੀ ਦੀ ਲੰਬੀ ਉਮਰ",
       "coloradapt-mobile": "ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਬਿਲਕੁਲ ਸਹੀ ਰੰਗ",
-      "jdm-blacklist": "ਜਪਾਨ ਵਿੱਚ ਰੇਸ। ਦਸ ਦੰਤਕਥਾਵਾਂ, ਇੱਕ Blacklist"
+      "jdm-blacklist": "ਜਪਾਨ ਵਿੱਚ ਰੇਸ। ਦਸ ਦੰਤਕਥਾਵਾਂ, ਇੱਕ Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "de": {
@@ -779,6 +799,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produkte",
       "text": "Alles läuft auf Ihrem Gerät. Keine Konten, keine Werbung, kein Tracking.",
       "extensions": "Browser-Erweiterungen",
+      "ai": "KI-Assistent",
       "games": "PC-Spiele",
       "mobileGames": "Mobile Spiele",
       "apps": "Desktop-Apps",
@@ -826,7 +847,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Besserer Sound in Spielen",
       "batteryadapt": "Längere Akkulaufzeit für Laptops",
       "coloradapt-mobile": "Perfekte Farben auf Ihrem Gerät",
-      "jdm-blacklist": "Rennen durch Japan. Zehn Legenden, eine Blacklist"
+      "jdm-blacklist": "Rennen durch Japan. Zehn Legenden, eine Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "jv": {
@@ -853,6 +875,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produk",
       "text": "Kabeh mlaku ing piranti panjenengan. Tanpa akun, tanpa iklan, tanpa pelacakan.",
       "extensions": "Ekstensi browser",
+      "ai": "Asisten AI",
       "games": "Game komputer",
       "mobileGames": "Game seluler",
       "apps": "Aplikasi desktop",
@@ -900,7 +923,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Swara game luwih apik",
       "batteryadapt": "Baterei laptop luwih awet",
       "coloradapt-mobile": "Werna sampurna ing piranti panjenengan",
-      "jdm-blacklist": "Balapan ngubengi Jepang. Sepuluh legendha, siji Blacklist"
+      "jdm-blacklist": "Balapan ngubengi Jepang. Sepuluh legendha, siji Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "ko": {
@@ -927,6 +951,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "제품",
       "text": "모든 기능이 사용자의 기기에서 실행됩니다. 계정, 광고, 추적이 없습니다.",
       "extensions": "브라우저 확장 프로그램",
+      "ai": "AI 어시스턴트",
       "games": "PC 게임",
       "mobileGames": "모바일 게임",
       "apps": "데스크톱 앱",
@@ -974,7 +999,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "게임 속 더 좋은 사운드",
       "batteryadapt": "노트북 배터리를 더 오래",
       "coloradapt-mobile": "내 기기에서 완벽한 색상",
-      "jdm-blacklist": "일본을 가로지르는 레이스. 열 명의 전설, 하나의 Blacklist"
+      "jdm-blacklist": "일본을 가로지르는 레이스. 열 명의 전설, 하나의 Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "fr": {
@@ -1001,6 +1027,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produits",
       "text": "Tout fonctionne sur votre appareil. Pas de compte, pas de publicité, pas de pistage.",
       "extensions": "Extensions de navigateur",
+      "ai": "Assistant IA",
       "games": "Jeux PC",
       "mobileGames": "Jeux mobiles",
       "apps": "Applications de bureau",
@@ -1048,7 +1075,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Un meilleur son dans les jeux",
       "batteryadapt": "Plus d’autonomie pour votre portable",
       "coloradapt-mobile": "Des couleurs parfaites sur votre appareil",
-      "jdm-blacklist": "Course à travers le Japon. Dix légendes, une Blacklist"
+      "jdm-blacklist": "Course à travers le Japon. Dix légendes, une Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "te": {
@@ -1075,6 +1103,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "ఉత్పత్తులు",
       "text": "అన్నీ మీ పరికరంలోనే పనిచేస్తాయి. ఖాతాలు లేవు, ప్రకటనలు లేవు, ట్రాకింగ్ లేదు.",
       "extensions": "బ్రౌజర్ ఎక్స్‌టెన్షన్లు",
+      "ai": "AI సహాయకుడు",
       "games": "కంప్యూటర్ గేమ్‌లు",
       "mobileGames": "మొబైల్ గేమ్‌లు",
       "apps": "డెస్క్‌టాప్ యాప్‌లు",
@@ -1122,7 +1151,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "గేమ్‌లలో మెరుగైన సౌండ్",
       "batteryadapt": "ల్యాప్‌టాప్ బ్యాటరీ ఎక్కువసేపు",
       "coloradapt-mobile": "మీ పరికరంలో పర్ఫెక్ట్ రంగులు",
-      "jdm-blacklist": "జపాన్ అంతటా రేస్. పది లెజెండ్లు, ఒకే Blacklist"
+      "jdm-blacklist": "జపాన్ అంతటా రేస్. పది లెజెండ్లు, ఒకే Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "tr": {
@@ -1149,6 +1179,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Ürünler",
       "text": "Her şey cihazınızda çalışır. Hesap yok, reklam yok, takip yok.",
       "extensions": "Tarayıcı uzantıları",
+      "ai": "Yapay zekâ asistanı",
       "games": "Bilgisayar oyunları",
       "mobileGames": "Mobil oyunlar",
       "apps": "Masaüstü uygulamaları",
@@ -1196,7 +1227,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Oyunlarda daha iyi ses",
       "batteryadapt": "Dizüstü bilgisayarda daha uzun pil ömrü",
       "coloradapt-mobile": "Cihazınızda kusursuz renkler",
-      "jdm-blacklist": "Japonya'da yarış. On efsane, tek Blacklist"
+      "jdm-blacklist": "Japonya'da yarış. On efsane, tek Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "vi": {
@@ -1223,6 +1255,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Sản phẩm",
       "text": "Mọi thứ chạy trên thiết bị của bạn. Không tài khoản, không quảng cáo, không theo dõi.",
       "extensions": "Tiện ích trình duyệt",
+      "ai": "Trợ lý AI",
       "games": "Trò chơi máy tính",
       "mobileGames": "Trò chơi di động",
       "apps": "Ứng dụng máy tính",
@@ -1270,7 +1303,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Âm thanh hay hơn khi chơi game",
       "batteryadapt": "Pin laptop dùng lâu hơn",
       "coloradapt-mobile": "Màu sắc hoàn hảo trên thiết bị của bạn",
-      "jdm-blacklist": "Đua xuyên Nhật Bản. Mười huyền thoại, một Blacklist"
+      "jdm-blacklist": "Đua xuyên Nhật Bản. Mười huyền thoại, một Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "it": {
@@ -1297,6 +1331,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Prodotti",
       "text": "Tutto funziona sul tuo dispositivo. Niente account, niente pubblicità, nessun tracciamento.",
       "extensions": "Estensioni per il browser",
+      "ai": "Assistente IA",
       "games": "Giochi per PC",
       "mobileGames": "Giochi per dispositivi mobili",
       "apps": "App desktop",
@@ -1344,7 +1379,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Audio migliore nei giochi",
       "batteryadapt": "Più autonomia per il portatile",
       "coloradapt-mobile": "Colori perfetti sul tuo dispositivo",
-      "jdm-blacklist": "Corse attraverso il Giappone. Dieci leggende, una Blacklist"
+      "jdm-blacklist": "Corse attraverso il Giappone. Dieci leggende, una Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "th": {
@@ -1371,6 +1407,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "ผลิตภัณฑ์",
       "text": "ทุกอย่างทำงานบนอุปกรณ์ของคุณ ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม",
       "extensions": "ส่วนขยายเบราว์เซอร์",
+      "ai": "ผู้ช่วย AI",
       "games": "เกมคอมพิวเตอร์",
       "mobileGames": "เกมมือถือ",
       "apps": "แอปเดสก์ท็อป",
@@ -1418,7 +1455,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "เสียงในเกมดีขึ้น",
       "batteryadapt": "แบตเตอรี่แล็ปท็อปอยู่ได้นานขึ้น",
       "coloradapt-mobile": "สีที่สมบูรณ์แบบบนอุปกรณ์ของคุณ",
-      "jdm-blacklist": "ซิ่งทั่วญี่ปุ่น สิบตำนาน หนึ่ง Blacklist"
+      "jdm-blacklist": "ซิ่งทั่วญี่ปุ่น สิบตำนาน หนึ่ง Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "uk": {
@@ -1445,6 +1483,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Продукти",
       "text": "Усе працює на вашому пристрої. Без акаунтів, реклами та стеження.",
       "extensions": "Розширення для браузера",
+      "ai": "ШІ-асистент",
       "games": "Ігри для комп’ютера",
       "mobileGames": "Мобільні ігри",
       "apps": "Програми для комп’ютера",
@@ -1492,7 +1531,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Кращий звук в іграх",
       "batteryadapt": "Довша робота ноутбука від батареї",
       "coloradapt-mobile": "Ідеальні кольори на вашому пристрої",
-      "jdm-blacklist": "Перегони Японією. Десять легенд, один Blacklist"
+      "jdm-blacklist": "Перегони Японією. Десять легенд, один Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "my": {
@@ -1519,6 +1559,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "ထုတ်ကုန်များ",
       "text": "အားလုံး သင့်စက်ပေါ်တွင်သာ အလုပ်လုပ်ပါသည်။ အကောင့် မလိုပါ၊ ကြော်ငြာ မရှိပါ၊ ခြေရာခံခြင်း မရှိပါ။",
       "extensions": "ဘရောက်ဇာ တိုးချဲ့မှုများ",
+      "ai": "AI လက်ထောက်",
       "games": "ကွန်ပျူတာ ဂိမ်းများ",
       "mobileGames": "မိုဘိုင်း ဂိမ်းများ",
       "apps": "ကွန်ပျူတာ အက်ပ်များ",
@@ -1566,7 +1607,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "ဂိမ်းများတွင် ပိုကောင်းသော အသံ",
       "batteryadapt": "လက်ပ်တော့ ဘက်ထရီ ပိုခံစေခြင်း",
       "coloradapt-mobile": "သင့်စက်ပေါ်တွင် ပြီးပြည့်စုံသော အရောင်များ",
-      "jdm-blacklist": "ဂျပန်တစ်ဝှမ်း ကားပြိုင်ပါ။ ဒဏ္ဍာရီ ဆယ်ဦး၊ Blacklist တစ်ခု"
+      "jdm-blacklist": "ဂျပန်တစ်ဝှမ်း ကားပြိုင်ပါ။ ဒဏ္ဍာရီ ဆယ်ဦး၊ Blacklist တစ်ခု",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "id": {
@@ -1593,6 +1635,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produk",
       "text": "Semuanya berjalan di perangkat Anda. Tanpa akun, tanpa iklan, tanpa pelacakan.",
       "extensions": "Ekstensi browser",
+      "ai": "Asisten AI",
       "games": "Game PC",
       "mobileGames": "Game seluler",
       "apps": "Aplikasi desktop",
@@ -1640,7 +1683,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Suara lebih baik dalam game",
       "batteryadapt": "Baterai laptop lebih tahan lama",
       "coloradapt-mobile": "Warna sempurna di perangkat Anda",
-      "jdm-blacklist": "Balapan melintasi Jepang. Sepuluh legenda, satu Blacklist"
+      "jdm-blacklist": "Balapan melintasi Jepang. Sepuluh legenda, satu Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "nl": {
@@ -1667,6 +1711,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Producten",
       "text": "Alles draait op uw apparaat. Geen accounts, geen advertenties, geen tracking.",
       "extensions": "Browserextensies",
+      "ai": "AI-assistent",
       "games": "Pc-games",
       "mobileGames": "Mobiele games",
       "apps": "Desktop-apps",
@@ -1714,7 +1759,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Beter geluid in games",
       "batteryadapt": "Langere accuduur voor laptops",
       "coloradapt-mobile": "Perfecte kleuren op uw apparaat",
-      "jdm-blacklist": "Racen door Japan. Tien legendes, één Blacklist"
+      "jdm-blacklist": "Racen door Japan. Tien legendes, één Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "sv": {
@@ -1741,6 +1787,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produkter",
       "text": "Allt körs på din enhet. Inga konton, ingen reklam, ingen spårning.",
       "extensions": "Webbläsartillägg",
+      "ai": "AI-assistent",
       "games": "Datorspel",
       "mobileGames": "Mobilspel",
       "apps": "Datorappar",
@@ -1788,7 +1835,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Bättre ljud i spel",
       "batteryadapt": "Längre batteritid för bärbara datorer",
       "coloradapt-mobile": "Perfekta färger på din enhet",
-      "jdm-blacklist": "Race genom Japan. Tio legender, en Blacklist"
+      "jdm-blacklist": "Race genom Japan. Tio legender, en Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "pl": {
@@ -1815,6 +1863,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produkty",
       "text": "Wszystko działa na Twoim urządzeniu. Bez kont, bez reklam, bez śledzenia.",
       "extensions": "Rozszerzenia przeglądarki",
+      "ai": "Asystent AI",
       "games": "Gry na komputer",
       "mobileGames": "Gry mobilne",
       "apps": "Aplikacje na komputer",
@@ -1862,7 +1911,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Lepszy dźwięk w grach",
       "batteryadapt": "Dłuższa praca laptopa na baterii",
       "coloradapt-mobile": "Idealne kolory na Twoim urządzeniu",
-      "jdm-blacklist": "Wyścigi przez Japonię. Dziesięć legend, jedna Blacklist"
+      "jdm-blacklist": "Wyścigi przez Japonię. Dziesięć legend, jedna Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "ro": {
@@ -1889,6 +1939,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produse",
       "text": "Totul rulează pe dispozitivul tău. Fără conturi, fără reclame, fără urmărire.",
       "extensions": "Extensii de browser",
+      "ai": "Asistent AI",
       "games": "Jocuri pentru PC",
       "mobileGames": "Jocuri mobile",
       "apps": "Aplicații pentru desktop",
@@ -1936,7 +1987,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Sunet mai bun în jocuri",
       "batteryadapt": "Autonomie mai mare pentru laptop",
       "coloradapt-mobile": "Culori perfecte pe dispozitivul tău",
-      "jdm-blacklist": "Curse prin Japonia. Zece legende, o singură Blacklist"
+      "jdm-blacklist": "Curse prin Japonia. Zece legende, o singură Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "hu": {
@@ -1963,6 +2015,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Termékek",
       "text": "Minden az Ön eszközén fut. Nincs fiók, nincs hirdetés, nincs követés.",
       "extensions": "Böngészőbővítmények",
+      "ai": "MI-asszisztens",
       "games": "Számítógépes játékok",
       "mobileGames": "Mobiljátékok",
       "apps": "Asztali alkalmazások",
@@ -2010,7 +2063,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Jobb hang a játékokban",
       "batteryadapt": "Hosszabb akkuidő a laptopon",
       "coloradapt-mobile": "Tökéletes színek az eszközén",
-      "jdm-blacklist": "Versenyezz Japánon át. Tíz legenda, egy Blacklist"
+      "jdm-blacklist": "Versenyezz Japánon át. Tíz legenda, egy Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "cs": {
@@ -2037,6 +2091,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Produkty",
       "text": "Vše běží ve vašem zařízení. Žádné účty, žádné reklamy, žádné sledování.",
       "extensions": "Rozšíření prohlížeče",
+      "ai": "AI asistent",
       "games": "Hry pro počítač",
       "mobileGames": "Mobilní hry",
       "apps": "Aplikace pro počítač",
@@ -2084,7 +2139,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Lepší zvuk ve hrách",
       "batteryadapt": "Delší výdrž baterie notebooku",
       "coloradapt-mobile": "Dokonalé barvy ve vašem zařízení",
-      "jdm-blacklist": "Závody napříč Japonskem. Deset legend, jeden Blacklist"
+      "jdm-blacklist": "Závody napříč Japonskem. Deset legend, jeden Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "el": {
@@ -2111,6 +2167,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "Προϊόντα",
       "text": "Όλα λειτουργούν στη συσκευή σας. Χωρίς λογαριασμούς, χωρίς διαφημίσεις, χωρίς παρακολούθηση.",
       "extensions": "Επεκτάσεις προγράμματος περιήγησης",
+      "ai": "Βοηθός AI",
       "games": "Παιχνίδια υπολογιστή",
       "mobileGames": "Παιχνίδια κινητού",
       "apps": "Εφαρμογές υπολογιστή",
@@ -2158,7 +2215,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "Καλύτερος ήχος στα παιχνίδια",
       "batteryadapt": "Μεγαλύτερη αυτονομία μπαταρίας φορητού υπολογιστή",
       "coloradapt-mobile": "Τέλεια χρώματα στη συσκευή σας",
-      "jdm-blacklist": "Αγώνες σε όλη την Ιαπωνία. Δέκα θρύλοι, μία Blacklist"
+      "jdm-blacklist": "Αγώνες σε όλη την Ιαπωνία. Δέκα θρύλοι, μία Blacklist",
+      "ada": "Adaptive Digital Assistant"
     }
   },
   "he": {
@@ -2185,6 +2243,7 @@ export const COPY: Record<LangCode, Copy> = {
       "title": "מוצרים",
       "text": "הכול פועל במכשיר שלכם. בלי חשבונות, בלי פרסומות, בלי מעקב.",
       "extensions": "תוספים לדפדפן",
+      "ai": "עוזר AI",
       "games": "משחקי מחשב",
       "mobileGames": "משחקים לנייד",
       "apps": "אפליקציות למחשב",
@@ -2232,7 +2291,8 @@ export const COPY: Record<LangCode, Copy> = {
       "soundadapt-gaming": "סאונד טוב יותר במשחקים",
       "batteryadapt": "חיי סוללה ארוכים יותר למחשב הנייד",
       "coloradapt-mobile": "צבעים מושלמים במכשיר שלכם",
-      "jdm-blacklist": "מרוץ ברחבי יפן. עשר אגדות, Blacklist אחת"
+      "jdm-blacklist": "מרוץ ברחבי יפן. עשר אגדות, Blacklist אחת",
+      "ada": "Adaptive Digital Assistant"
     }
   }
 };

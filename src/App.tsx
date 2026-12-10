@@ -109,6 +109,7 @@ export default function App() {
   const extensions = PRODUCTS.filter((p) => p.kind === 'extension');
   const apps = PRODUCTS.filter((p) => p.kind === 'app');
   const mobile = PRODUCTS.filter((p) => p.kind === 'mobile');
+  const ai = PRODUCTS.filter((p) => p.kind === 'ai');
   const games = PRODUCTS.filter((p) => p.kind === 'game');
   const mobileGames = PRODUCTS.filter((p) => p.kind === 'mobilegame');
 
@@ -145,6 +146,9 @@ export default function App() {
             <h2>{c.products.title}</h2>
             <p>{c.products.text}</p>
           </div>
+
+          <h3 className="group-title">{c.products.ai}</h3>
+          <div className="list">{ai.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.tagline ?? p.id] ?? ''} soon={c.products.soon} />)}</div>
 
           <h3 className="group-title">{c.products.games}</h3>
           <div className="list">{games.map((p) => <ProductRow key={p.id} p={p} tagline={c.taglines[p.tagline ?? p.id] ?? ''} soon={c.products.soon} />)}</div>

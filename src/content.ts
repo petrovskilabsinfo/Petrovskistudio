@@ -25,20 +25,22 @@ export type StoreId = 'chrome' | 'edge' | 'steam' | 'msstore' | 'appstore' | 'go
 export interface Product {
   id: string;
   name: string;
-  kind: 'game' | 'mobilegame' | 'extension' | 'app' | 'mobile';
+  kind: 'ai' | 'game' | 'mobilegame' | 'extension' | 'app' | 'mobile';
   tagline?: string;                                    // key in the texts when it differs from id
   icon: string;                                        // file in /public/icons
   links: Partial<Record<StoreId, string | 'soon'>>;    // 'soon' = not published yet
 }
 
 export const PRODUCTS: Product[] = [
+  // ---------------------------------------------------------------- AI assistant
+  {
+    id: 'ada', name: 'ADA', kind: 'ai', icon: '/icons/ada.png',
+    links: { steam: 'soon', msstore: 'soon' }
+  },
   // ---------------------------------------------------------------- games
   {
     id: 'jdm-blacklist', name: 'JDM Blacklist', kind: 'game', icon: '/icons/jdm-blacklist.png',
-      links: {
-      steam: 'https://store.steampowered.com/app/5820750/JDM_Blacklist/',
-      msstore: 'https://apps.microsoft.com/detail/9mz1smgxcxt7'
-    }
+    links: { steam: 'soon', msstore: 'https://apps.microsoft.com/detail/9mz1smgxcxt7' }
   },
   {
     id: 'jdm-blacklist-mobile', name: 'JDM Blacklist', kind: 'mobilegame', icon: '/icons/jdm-blacklist.png', tagline: 'jdm-blacklist',
@@ -119,10 +121,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'batteryadapt', name: 'BatteryAdapt', kind: 'app', icon: '/icons/batteryadapt.png',
-     links: {
-      steam: 'https://store.steampowered.com/app/5820750/JDM_Blacklist/',
-      msstore: 'https://apps.microsoft.com/detail/9phkljx60cm4'
-    }
+    links: { steam: 'soon', msstore: 'soon' }
   },
   // ---------------------------------------------------------------- mobile apps
   {
